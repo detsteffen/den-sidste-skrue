@@ -124,8 +124,16 @@ DSS_HOST=root@91.98.223.238 deploy/hetzner/deploy.sh
 
 The Docker image builds the site and serves it with `server.py`, which also
 takes the quote form; requests land in the volume `den-sidste-skrue_leads`
-(`docker exec den-sidste-skrue-site-1 ls leads`). The domain is routed by
-the one Caddy on the server, whose site block lives in telefonist's repo
+(`docker exec den-sidste-skrue-site-1 ls leads`) and are mailed with their
+files to kasper@densidsteskrue.dk (a Microsoft 365 mailbox) through
+Bisgaard Solutions' Resend account, from hjemmeside@bisgaardsolutions.com
+with the customer as reply-to. The Resend key is in
+`/etc/den-sidste-skrue/mail.env` on the server (`RESEND_API_KEY=…`, mode
+600); without it, requests are only stored. A request that could not be
+mailed is logged with its folder name
+(`docker logs den-sidste-skrue-site-1 2>&1 | grep 'not mailed'`).
+
+The domain is routed by the one Caddy on the server, whose site block lives in telefonist's repo
 (`deploy/hetzner/Caddyfile`); `densidsteskrue.91-98-223-238.sslip.io`
 reaches the site whatever the domain's DNS says. The domain is registered
 at one.com, where its A records for `@` and `www` point to the server.

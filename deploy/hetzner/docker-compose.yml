@@ -22,6 +22,15 @@ services:
         BUILD_DATE: ${BUILD_DATE:-}
     restart: unless-stopped
     logging: *logging
+    # Each quote request is mailed to Kasper through Bisgaard Solutions'
+    # Resend account. The key lives outside /opt/den-sidste-skrue, which
+    # deploy.sh overwrites; without it, requests are only stored.
+    environment:
+      LEAD_FROM: Den Sidste Skrue <hjemmeside@bisgaardsolutions.com>
+      LEAD_TO: kasper@densidsteskrue.dk
+    env_file:
+      - path: /etc/den-sidste-skrue/mail.env
+        required: false
     volumes:
       - leads:/app/leads
     networks:
