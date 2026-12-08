@@ -1,36 +1,29 @@
 @font-face {
-  font-family: 'Fraunces';
-  src: url('fonts/fraunces-latin-wght-normal.woff2') format('woff2');
+  font-family: 'Archivo';
+  src: url('fonts/archivo-latin-wdth-normal.woff2') format('woff2');
   font-weight: 100 900;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Inter';
-  src: url('fonts/inter-latin-wght-normal.woff2') format('woff2');
-  font-weight: 100 900;
+  font-stretch: 62% 125%;
   font-display: swap;
 }
 
 :root {
-  --paper: #f6f1e4;
-  --card: #fffdf7;
-  --panel: #eae4d2;
-  --line: #d9d0ba;
-  --ink: #1c3a2e;
-  --ink-deep: #142a21;
-  --ink-soft: #b9c6bc;
-  --muted: #4b5f53;
-  --brass: #b8892f;
-  /* Brass dark enough for small text on paper. */
-  --brass-deep: #80601f;
+  --paper: #f7f4ee;
+  --card: #fffefb;
+  --panel: #ece8df;
+  --line: #dcd6ca;
+  --ink: #1d1e19;
+  --ink-deep: #141511;
+  --ink-soft: #c4c1b8;
+  --muted: #5b5a52;
+  --accent: #dc5a1f;
+  /* Orange dark enough for small text on paper. */
+  --accent-deep: #b5481a;
   --error: #b3261e;
-  --rule: rgba(28, 58, 46, 0.18);
-  --serif: 'Fraunces', Georgia, serif;
-  --sans: 'Inter', system-ui, sans-serif;
+  --rule: rgba(29, 30, 25, 0.16);
+  --sans: 'Archivo', system-ui, sans-serif;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --shadow: 0 1px 2px rgba(20, 42, 33, 0.06),
-    0 24px 48px -24px rgba(20, 42, 33, 0.32);
+  --shadow: 0 1px 2px rgba(20, 21, 17, 0.06),
+    0 24px 48px -24px rgba(20, 21, 17, 0.32);
   --header-height: 84px;
   --section: clamp(64px, 9vw, 124px);
   --gap: clamp(32px, 6vw, 88px);
@@ -100,7 +93,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 3px solid var(--brass);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -140,15 +133,7 @@ textarea {
   flex: none;
   width: 1em;
   height: 1em;
-  color: var(--brass);
-  --star: var(--paper);
-}
-
-.screw-star {
-  fill: var(--star);
-  stroke: var(--star);
-  stroke-width: 7;
-  stroke-linejoin: round;
+  color: var(--accent);
 }
 
 /* Header */
@@ -166,7 +151,7 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(246, 241, 228, 0.86);
+  background: rgba(247, 244, 238, 0.86);
   backdrop-filter: blur(14px) saturate(1.3);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s, box-shadow 0.3s;
@@ -174,7 +159,7 @@ textarea {
 
 .is-scrolled .header {
   border-color: var(--line);
-  box-shadow: 0 14px 30px -26px rgba(20, 42, 33, 0.6);
+  box-shadow: 0 14px 30px -26px rgba(20, 21, 17, 0.6);
 }
 
 .header-row {
@@ -187,27 +172,32 @@ textarea {
 
 .brand {
   display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--serif);
-  font-size: 1.3rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
   text-decoration: none;
-  white-space: nowrap;
 }
 
 .header .brand {
   margin-right: auto;
 }
 
-.brand .screw {
-  width: 30px;
-  height: 30px;
+.logo {
+  display: block;
+  height: 50px;
+  aspect-ratio: 1740 / 352;
+  transition: height 0.35s var(--ease);
+}
+
+.is-scrolled .header .logo {
+  height: 42px;
+}
+
+.logo-dot {
+  color: var(--accent);
+  transform-box: fill-box;
+  transform-origin: center;
   transition: transform 0.8s var(--ease);
 }
 
-.brand:hover .screw {
+.brand:hover .logo-dot {
   transform: rotate(120deg);
 }
 
@@ -230,7 +220,7 @@ textarea {
   right: 0;
   bottom: 2px;
   height: 2px;
-  background: var(--brass);
+  background: var(--accent);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.35s var(--ease);
@@ -350,7 +340,7 @@ textarea {
 .button:hover {
   background: var(--ink-deep);
   border-color: var(--ink-deep);
-  box-shadow: 0 14px 24px -16px rgba(20, 42, 33, 0.8);
+  box-shadow: 0 14px 24px -16px rgba(20, 21, 17, 0.8);
   transform: translateY(-2px);
 }
 
@@ -388,7 +378,7 @@ textarea {
 
 .button-ghost {
   background: transparent;
-  border-color: rgba(246, 241, 228, 0.4);
+  border-color: rgba(247, 244, 238, 0.4);
   color: var(--paper);
 }
 
@@ -465,8 +455,7 @@ textarea {
 .hero h1,
 .page-head h1,
 .closing-line {
-  font-family: var(--serif);
-  font-weight: 560;
+  font-weight: 760;
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
@@ -579,7 +568,7 @@ textarea {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--brass);
+  background: var(--accent);
 }
 
 .slide.is-current figcaption {
@@ -594,7 +583,7 @@ textarea {
   display: none;
   padding: 4px 6px;
   border-radius: 999px;
-  background: rgba(20, 42, 33, 0.5);
+  background: rgba(20, 21, 17, 0.5);
   backdrop-filter: blur(6px);
 }
 
@@ -618,7 +607,7 @@ textarea {
   width: 7px;
   height: 7px;
   border-radius: 999px;
-  background: rgba(255, 253, 247, 0.6);
+  background: rgba(255, 254, 251, 0.6);
   transition: width 0.3s var(--ease), background 0.3s;
 }
 
@@ -632,7 +621,7 @@ textarea {
   top: 3%;
   left: -9%;
   width: clamp(104px, 30%, 150px);
-  filter: drop-shadow(0 12px 18px rgba(20, 42, 33, 0.28));
+  filter: drop-shadow(0 12px 18px rgba(20, 21, 17, 0.28));
 }
 
 .seal svg {
@@ -653,8 +642,7 @@ textarea {
 }
 
 .seal-screw {
-  color: var(--brass);
-  --star: var(--ink);
+  color: var(--accent);
 }
 
 .facts {
@@ -684,7 +672,6 @@ textarea {
   width: 22px;
   height: 22px;
   margin-top: 3px;
-  --star: var(--card);
 }
 
 .facts p {
@@ -695,9 +682,8 @@ textarea {
 .facts strong {
   display: block;
   color: var(--ink);
-  font-family: var(--serif);
   font-size: 1.15rem;
-  font-weight: 600;
+  font-weight: 820;
 }
 
 /* Quote form */
@@ -753,8 +739,7 @@ textarea {
   border: 1.5px solid var(--ink);
   border-radius: 50%;
   background: var(--card);
-  font-family: var(--serif);
-  font-weight: 600;
+  font-weight: 820;
 }
 
 .step-number {
@@ -798,9 +783,8 @@ textarea {
 
 .call-card strong {
   color: var(--ink);
-  font-family: var(--serif);
   font-size: 1.3rem;
-  font-weight: 600;
+  font-weight: 820;
 }
 
 .quote-card {
@@ -875,7 +859,7 @@ textarea {
   border-color: var(--ink);
   outline: 0;
   background: #fff;
-  box-shadow: 0 0 0 4px rgba(184, 137, 47, 0.3);
+  box-shadow: 0 0 0 4px rgba(220, 90, 31, 0.3);
 }
 
 .field [aria-invalid='true'] {
@@ -893,7 +877,7 @@ textarea {
   justify-items: center;
   gap: 2px;
   padding: 22px 16px;
-  border: 1.5px dashed rgba(28, 58, 46, 0.4);
+  border: 1.5px dashed rgba(29, 30, 25, 0.4);
   border-radius: 14px;
   background: var(--paper);
   text-align: center;
@@ -913,7 +897,7 @@ textarea {
 }
 
 .upload:focus-within {
-  outline: 3px solid var(--brass);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -1010,13 +994,11 @@ textarea {
   width: 72px;
   height: 72px;
   margin: 0 auto 22px;
-  --star: var(--card);
 }
 
 .quote-done h3 {
-  font-family: var(--serif);
   font-size: 1.9rem;
-  font-weight: 560;
+  font-weight: 760;
 }
 
 .quote-done p {
@@ -1088,15 +1070,13 @@ textarea {
 .review::before {
   content: '“';
   height: 34px;
-  color: var(--brass);
-  font-family: var(--serif);
+  color: var(--accent);
   font-size: 4.5rem;
   line-height: 0.9;
 }
 
 .review blockquote {
   margin-top: 12px;
-  font-family: var(--serif);
   font-size: 1.2rem;
   line-height: 1.45;
 }
@@ -1124,8 +1104,8 @@ textarea {
   overflow: clip;
   padding: var(--section) 0;
   background:
-    radial-gradient(56rem 34rem at 0% 0%, rgba(184, 137, 47, 0.16), transparent 62%),
-    radial-gradient(40rem 30rem at 100% 100%, rgba(185, 198, 188, 0.08), transparent 60%),
+    radial-gradient(56rem 34rem at 0% 0%, rgba(220, 90, 31, 0.16), transparent 62%),
+    radial-gradient(40rem 30rem at 100% 100%, rgba(196, 193, 184, 0.08), transparent 60%),
     var(--ink-deep);
   color: var(--paper);
 }
@@ -1142,7 +1122,7 @@ textarea {
   align-items: center;
   gap: 10px;
   margin-bottom: 22px;
-  color: var(--brass);
+  color: var(--accent);
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.01em;
@@ -1150,7 +1130,7 @@ textarea {
 }
 
 .insta-handle:hover {
-  color: #d4a548;
+  color: #ee7a4c;
 }
 
 .ig {
@@ -1173,7 +1153,7 @@ textarea {
 }
 
 .insta-band .carousel-buttons button {
-  border-color: rgba(246, 241, 228, 0.35);
+  border-color: rgba(247, 244, 238, 0.35);
   color: var(--paper);
 }
 
@@ -1216,7 +1196,7 @@ textarea {
 }
 
 .insta-card > a:focus-visible {
-  outline: 2px solid var(--brass);
+  outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
 
@@ -1237,7 +1217,7 @@ textarea {
   display: grid;
   gap: 6px;
   padding: 72px 20px 20px;
-  background: linear-gradient(transparent, rgba(10, 22, 17, 0.88));
+  background: linear-gradient(transparent, rgba(10, 10, 8, 0.88));
 }
 
 .insta-caption time {
@@ -1266,7 +1246,7 @@ textarea {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: rgba(10, 22, 17, 0.55);
+  background: rgba(10, 10, 8, 0.55);
   backdrop-filter: blur(6px);
 }
 
@@ -1285,15 +1265,15 @@ textarea {
   justify-content: center;
   gap: 10px;
   padding: 28px 22px;
-  border: 1px solid rgba(246, 241, 228, 0.16);
-  background: rgba(246, 241, 228, 0.05);
+  border: 1px solid rgba(247, 244, 238, 0.16);
+  background: rgba(247, 244, 238, 0.05);
   text-align: center;
   transition: background 0.35s var(--ease), border-color 0.35s var(--ease);
 }
 
 .insta-follow > a:hover {
-  border-color: rgba(184, 137, 47, 0.6);
-  background: rgba(246, 241, 228, 0.09);
+  border-color: rgba(220, 90, 31, 0.6);
+  background: rgba(247, 244, 238, 0.09);
 }
 
 .insta-avatar {
@@ -1301,7 +1281,7 @@ textarea {
   height: 96px;
   margin-bottom: 8px;
   padding: 3px;
-  border: 2px solid var(--brass);
+  border: 2px solid var(--accent);
   border-radius: 50%;
   object-fit: cover;
 }
@@ -1310,14 +1290,12 @@ textarea {
   width: 64px;
   height: 64px;
   margin-bottom: 8px;
-  color: var(--brass);
-  --star: var(--ink-deep);
+  color: var(--accent);
 }
 
 .insta-follow strong {
-  font-family: var(--serif);
   font-size: 1.35rem;
-  font-weight: 560;
+  font-weight: 760;
 }
 
 .insta-follow span {
@@ -1340,7 +1318,7 @@ textarea {
 }
 
 .insta-follow > a:hover .insta-arrow {
-  background: var(--brass);
+  background: var(--accent);
   transform: translateX(4px);
 }
 
@@ -1384,9 +1362,9 @@ textarea {
   height: 90%;
   background: linear-gradient(
     to top,
-    rgba(20, 42, 33, 0.96) 0%,
-    rgba(20, 42, 33, 0.86) 45%,
-    rgba(20, 42, 33, 0) 100%
+    rgba(20, 21, 17, 0.96) 0%,
+    rgba(20, 21, 17, 0.86) 45%,
+    rgba(20, 21, 17, 0) 100%
   );
 }
 
@@ -1400,16 +1378,15 @@ textarea {
 }
 
 .panel h3 {
-  font-family: var(--serif);
   font-size: 1.75rem;
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.1;
   letter-spacing: -0.01em;
 }
 
 .panel-more p {
   margin-top: 12px;
-  color: rgba(246, 241, 228, 0.86);
+  color: rgba(247, 244, 238, 0.86);
 }
 
 .panel-more ul {
@@ -1420,16 +1397,16 @@ textarea {
 }
 
 .panel-more li {
-  border: 1px solid rgba(246, 241, 228, 0.4);
+  border: 1px solid rgba(247, 244, 238, 0.4);
   border-radius: 999px;
-  background: rgba(20, 42, 33, 0.4);
+  background: rgba(20, 21, 17, 0.4);
   font-size: 0.875rem;
   transition: background 0.25s, border-color 0.25s;
 }
 
 .panel-more li:hover {
   border-color: var(--paper);
-  background: rgba(20, 42, 33, 0.7);
+  background: rgba(20, 21, 17, 0.7);
 }
 
 .panel-more li a {
@@ -1602,9 +1579,8 @@ textarea {
 
 .prose h2 {
   margin: 2em 0 0.4em;
-  font-family: var(--serif);
   font-size: 1.5rem;
-  font-weight: 560;
+  font-weight: 760;
 }
 
 .prose a,
@@ -1654,14 +1630,12 @@ textarea {
   align-self: center;
   width: 20px;
   height: 20px;
-  --star: var(--panel);
 }
 
 .values h3,
 .process h3 {
-  font-family: var(--serif);
   font-size: 1.35rem;
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.2;
 }
 
@@ -1756,7 +1730,7 @@ textarea {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(rgba(10, 22, 17, 0) 38%, rgba(10, 22, 17, 0.8));
+  background: linear-gradient(rgba(10, 10, 8, 0) 38%, rgba(10, 10, 8, 0.8));
 }
 
 .area-tile:hover img {
@@ -1773,9 +1747,8 @@ textarea {
 }
 
 .area-tile strong {
-  font-family: var(--serif);
   font-size: clamp(1.7rem, 3vw, 2.6rem);
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.05;
   letter-spacing: -0.02em;
 }
@@ -1785,11 +1758,11 @@ textarea {
 }
 
 .area-tile .area-number {
-  color: rgba(246, 241, 228, 0.8);
+  color: rgba(247, 244, 238, 0.8);
 }
 
 .area-number {
-  color: var(--brass);
+  color: var(--accent);
   font-size: 0.85rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -1812,7 +1785,7 @@ textarea {
 }
 
 .area-tile:hover .area-tile-arrow {
-  background: var(--brass);
+  background: var(--accent);
   transform: translateY(4px);
 }
 
@@ -1874,7 +1847,7 @@ a.service:hover .service-more::after {
 }
 
 a.service:hover h3 {
-  color: var(--brass-deep);
+  color: var(--accent-deep);
 }
 
 .service-photo {
@@ -1896,9 +1869,8 @@ a.service:hover h3 {
 }
 
 .service h3 {
-  font-family: var(--serif);
   font-size: clamp(1.2rem, 1.8vw, 1.5rem);
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.2;
   letter-spacing: -0.01em;
 }
@@ -1944,7 +1916,7 @@ a.service:hover h3 {
   bottom: 14px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(20, 42, 33, 0.6);
+  background: rgba(20, 21, 17, 0.6);
   color: var(--paper);
   font-size: 0.8rem;
 }
@@ -1972,9 +1944,8 @@ a.service:hover h3 {
 }
 
 .service-aside h2 {
-  font-family: var(--serif);
   font-size: 1.3rem;
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.2;
 }
 
@@ -1995,8 +1966,7 @@ a.service:hover h3 {
   width: 16px;
   height: 16px;
   align-self: center;
-  color: var(--brass);
-  --star: var(--card);
+  color: var(--accent);
 }
 
 .service-siblings {
@@ -2041,7 +2011,7 @@ a.service:hover h3 {
 .eyebrow,
 .answer-label,
 .toc-title {
-  color: var(--brass-deep);
+  color: var(--accent-deep);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -2088,9 +2058,8 @@ a.service:hover h3 {
 
 .post-card-title {
   margin-top: 8px;
-  font-family: var(--serif);
   font-size: 1.35rem;
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.2;
   text-wrap: balance;
 }
@@ -2223,7 +2192,6 @@ a.service:hover h3 {
 .answer-label .screw {
   width: 18px;
   height: 18px;
-  --star: var(--card);
 }
 
 .article-photo figcaption {
@@ -2271,7 +2239,7 @@ a.service:hover h3 {
 
 .toc a:hover,
 .toc a[aria-current='true'] {
-  border-left-color: var(--brass);
+  border-left-color: var(--accent);
   color: var(--ink);
 }
 
@@ -2285,8 +2253,7 @@ a.service:hover h3 {
 .key-facts h2,
 .faq h2,
 .sources h2 {
-  font-family: var(--serif);
-  font-weight: 560;
+  font-weight: 760;
   letter-spacing: -0.01em;
 }
 
@@ -2311,7 +2278,6 @@ a.service:hover h3 {
   width: 16px;
   height: 16px;
   transform: translateY(2px);
-  --star: var(--panel);
 }
 
 .article-prose {
@@ -2333,16 +2299,14 @@ a.service:hover h3 {
 
 .article-prose h2 {
   margin-top: 2.2em;
-  font-family: var(--serif);
-  font-weight: 560;
+  font-weight: 760;
   letter-spacing: -0.01em;
 }
 
 .article-prose h3 {
   margin-top: 1.8em;
-  font-family: var(--serif);
   font-size: 1.3rem;
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.25;
 }
 
@@ -2352,7 +2316,7 @@ a.service:hover h3 {
 }
 
 .article-prose a {
-  text-decoration-color: var(--brass);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
 }
@@ -2387,7 +2351,7 @@ a.service:hover h3 {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--brass);
+  background: var(--accent);
 }
 
 .article-prose ol {
@@ -2423,7 +2387,7 @@ a.service:hover h3 {
 
 .article-prose blockquote {
   padding-left: 22px;
-  border-left: 3px solid var(--brass);
+  border-left: 3px solid var(--accent);
   color: var(--muted);
 }
 
@@ -2548,9 +2512,8 @@ a.service:hover h3 {
 }
 
 .article-cta h2 {
-  font-family: var(--serif);
   font-size: clamp(1.6rem, 2.8vw, 2.2rem);
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1.1;
 }
 
@@ -2566,12 +2529,12 @@ a.service:hover h3 {
 .article-cta .article-cta-service {
   margin-top: 22px;
   padding-top: 18px;
-  border-top: 1px solid rgba(246, 241, 228, 0.16);
+  border-top: 1px solid rgba(247, 244, 238, 0.16);
 }
 
 .article-cta-service a {
   color: var(--paper);
-  text-decoration-color: var(--brass);
+  text-decoration-color: var(--accent);
   text-underline-offset: 3px;
 }
 
@@ -2595,10 +2558,9 @@ a.service:hover h3 {
   position: sticky;
   top: calc(var(--header-height) + 24px);
   align-self: start;
-  color: var(--brass);
-  font-family: var(--serif);
+  color: var(--accent);
   font-size: clamp(2.4rem, 4vw, 3.4rem);
-  font-weight: 560;
+  font-weight: 760;
   line-height: 1;
 }
 
@@ -2609,9 +2571,8 @@ a.service:hover h3 {
 }
 
 .glossary dt {
-  font-family: var(--serif);
   font-size: 1.2rem;
-  font-weight: 600;
+  font-weight: 820;
 }
 
 .glossary dd {
@@ -2757,13 +2718,12 @@ a.service:hover h3 {
   width: 0.27em;
   height: 0.27em;
   margin-left: 0.06em;
-  --star: var(--ink-deep);
 }
 
 .closing .rings {
   right: -14%;
   width: clamp(340px, 52vw, 720px);
-  color: rgba(246, 241, 228, 0.1);
+  color: rgba(247, 244, 238, 0.1);
   transform: translateY(-56%);
 }
 
@@ -2778,7 +2738,7 @@ a.service:hover h3 {
   grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
   gap: 40px;
   padding: 48px 0;
-  border-top: 1px solid rgba(246, 241, 228, 0.16);
+  border-top: 1px solid rgba(247, 244, 238, 0.16);
 }
 
 .footer h2 {
@@ -2792,7 +2752,7 @@ a.service:hover h3 {
 
 .footer-cols p,
 .footer-cols li {
-  color: rgba(246, 241, 228, 0.84);
+  color: rgba(247, 244, 238, 0.84);
   font-size: 0.98rem;
   line-height: 1.9;
 }
@@ -2807,13 +2767,12 @@ a.service:hover h3 {
 }
 
 .footer-cols .brand {
-  margin-bottom: 8px;
+  margin-bottom: 16px;
   color: var(--paper);
-  font-size: 1.4rem;
 }
 
-.footer .brand .screw {
-  --star: var(--ink-deep);
+.footer .logo {
+  height: 46px;
 }
 
 .footer-bottom {
@@ -2823,7 +2782,7 @@ a.service:hover h3 {
   justify-content: space-between;
   gap: 8px 24px;
   padding: 22px 0 28px;
-  border-top: 1px solid rgba(246, 241, 228, 0.16);
+  border-top: 1px solid rgba(247, 244, 238, 0.16);
   color: var(--ink-soft);
   font-size: 0.875rem;
 }
@@ -2979,9 +2938,8 @@ a.service:hover h3 {
   .nav-link {
     padding: 20px 0;
     border-bottom: 1px solid var(--line);
-    font-family: var(--serif);
     font-size: 2rem;
-    font-weight: 560;
+    font-weight: 760;
   }
 
   .nav-link::after {
@@ -3102,7 +3060,7 @@ a.service:hover h3 {
     gap: 10px;
     padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--line);
-    background: rgba(246, 241, 228, 0.92);
+    background: rgba(247, 244, 238, 0.92);
     backdrop-filter: blur(12px);
     transition: transform 0.35s var(--ease);
   }
@@ -3121,8 +3079,8 @@ a.service:hover h3 {
     display: none;
   }
 
-  .brand {
-    font-size: 1.2rem;
+  .logo {
+    height: 42px;
   }
 
   .actions .button {
