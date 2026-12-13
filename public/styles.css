@@ -479,6 +479,10 @@ textarea {
   font-size: clamp(1.1rem, 1.4vw, 1.25rem);
 }
 
+.lead p + p {
+  margin-top: 14px;
+}
+
 /* Hero */
 
 .hero {

@@ -13,9 +13,9 @@ const slides = [
   { photo: 'vinduer', label: 'Vinduer og døre', alt: 'Trævindue set indefra' },
 ];
 const facts = [
-  ['Ordentlighed', 'Vi holder, hvad vi lover.'],
-  ['Kvalitet', 'Vi går ikke på kompromis med detaljerne.'],
-  ['Personlig service', 'Direkte kontakt og klare aftaler.'],
+  ['Ansvarlighed', 'Vi tager ejerskab og holder, hvad vi lover.'],
+  ['Kvalitet', 'Vi går op i godt håndværk og gennemtænkte løsninger.'],
+  ['God kundeoplevelse', 'Vi gør det nemt og trygt at være kunde med direkte kontakt og klar kommunikation.'],
 ];
 ---
 
@@ -23,7 +23,10 @@ const facts = [
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1>{site.slogan}.</h1>
-      <p class="lead">{site.name} er et tømrerfirma i {site.city}. Vi laver tømrerarbejde, flisearbejde og badeværelsesrenovering for boligejere, fra mindre forbedringer til større renoveringer.</p>
+      <div class="lead">
+        <p>{site.name} er et tømrerfirma i {site.city}. Vi laver tømrerarbejde, flisearbejde og badeværelsesrenoveringer for erhvervskunder og boligejere – fra mindre forbedringer til større renoveringer.</p>
+        <p>Vi mener, at godt håndværk handler om mere end det, vi bygger. Det handler også om den tillid, vi skaber, og den oplevelse, vi giver vores kunder helt til den sidste skrue.</p>
+      </div>
       <div class="actions" data-own-cta>
         <a class="button" href="#pris">Få et uforpligtende tilbud</a>
         <a class="button button-outline" href={`tel:${site.phoneHref}`}>Ring: {site.phone}</a>
