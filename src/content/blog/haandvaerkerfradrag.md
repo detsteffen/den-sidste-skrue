@@ -3,6 +3,7 @@ title: "Håndværkerfradrag 2026: hvad giver fradrag – og hvad gør ikke?"
 description: "Håndværkerfradraget er 9.000 kr. pr. person i 2026, men kun til grøn istandsættelse. Se hvilke tømreropgaver der tæller, og hvordan du får fradraget."
 answer: "Håndværkerfradraget hedder i dag fradrag for grøn istandsættelse. I 2026 kan hver voksen trække op til 9.000 kr. i arbejdsløn fra, og fradraget er værd ca. 26 % – højst omkring 2.300 kr. i sparet skat pr. person. Nye vinduer og yderdøre samt isolering af tag, loft, ydervægge og gulv giver fradrag. Et nyt badeværelse, et nyt tag uden isolering, trægulve og terrasser gør ikke. Materialer tæller aldrig, og du skal betale digitalt."
 category: foer-du-gaar-i-gang
+service: vinduer-og-doere
 photo: vinduer
 photoAlt: "Hvidt tofløjet vindue med sprosser set indefra, med efterårstræer udenfor."
 published: 2026-11-28

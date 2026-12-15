@@ -3,6 +3,7 @@ title: "Badeværelse på træbjælkelag: sådan bygges vådrummet rigtigt"
 description: "Et vådrum på træbjælkelag kræver stift gulv, fald, membran og rigtig placeret afløb. Her er reglerne, konstruktionerne og hvornår du skal bruge en ingeniør."
 answer: "Et badeværelse kan godt bygges på et træbjælkelag, men træ tåler ikke vand og giver efter, så gulvet skal gøres stift og vandtæt. SBi-anvisning 252 beskriver især to løsninger: et støbt gulv på bjælkerne eller et let pladegulv med membran, hvor krydsfiner under fliser kun må bruges i belastningsklasse L. Træet skal have under 13 % fugt. I en etagebolig kræver det byggetilladelse, hvis den nye gulvopbygning øger lasten på bjælkelaget med mere end 5 %."
 category: badevaerelse
+service: badevaerelsesrenovering
 photo: gulve
 photoAlt: "Gammelt trægulv lagt i sildebensmønster, set tæt på."
 published: 2026-11-28

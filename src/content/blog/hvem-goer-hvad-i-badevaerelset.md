@@ -3,6 +3,7 @@ title: "Hvem gør hvad, når badeværelset skal renoveres? Fag og autorisation"
 description: "Tømrer, murer, VVS, el og maler: se hvem der gør hvad i et nyt badeværelse, hvilke fag der kræver autorisation, og hvad du selv må lave."
 answer: "Et nyt badeværelse kræver typisk en VVS-installatør, en elinstallatør, en murer eller flisemontør, en tømrer og en maler. Af badeværelsets fag kræver kun VVS, kloak og el autorisation, og autorisationen tildeles virksomheden. Siden 1. januar 2025 må asbest kun nedrives af autoriserede virksomheder. Du må selv skifte fx et blandingsbatteri, når der er afspærringsventiler, og et toilet med samme tilslutning, men ikke ændre de faste installationer. Med én hovedentreprenør får du én kontrakt og én, der koordinerer."
 category: badevaerelse
+service: badevaerelsesrenovering
 photo: renovering
 photoAlt: "Byggeri under opførelse med stablet konstruktionstræ og stillads."
 published: 2026-11-28

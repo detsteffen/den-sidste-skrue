@@ -3,6 +3,7 @@ title: "Hvad koster flisearbejde pr. m² i 2026? Gulv, væg og mosaik"
 description: "Flisearbejde koster typisk 320–960 kr. pr. m² i arbejdsløn i 2026, inkl. moms. Se priser på gulv, væg, mosaik, forarbejde, timeløn og materialer."
 answer: "At få lagt klinker på et gulv koster i 2026 typisk 320–960 kr. pr. m² i arbejdsløn inkl. moms, i gennemsnit ca. 650 kr. Vægfliser i et køkken ligger på 240–800 kr. og mosaik på 400–1.200 kr. Oveni kommer fliser (150–800 kr. pr. m²) og forarbejde som spartling og primer (100–400 kr. pr. m²). Alt inklusive koster et køkken- eller entrégulv 600–1.400 kr. pr. m² og et badeværelse med vådrumssikring 900–2.000 kr. pr. m². Tallene er markedsestimater."
 category: fliser
+service: fliser-paa-gulv-og-vaeg
 photo: fliser
 photoAlt: "Hvide metrofliser med facetkant sat i forbandt med mørk fuge."
 published: 2026-11-28

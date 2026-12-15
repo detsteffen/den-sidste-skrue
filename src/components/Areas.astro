@@ -11,7 +11,7 @@ const services = await allServices();
     <div class="section-head" data-reveal>
       <div>
         <h2 class="section-title">Vi udfører</h2>
-        <p class="section-lead">Tømrerarbejde og flisearbejde, også badeværelsesrenovering, for boligejere i {site.city} og omegn.</p>
+        <p class="section-lead">Tømrerarbejde og flisearbejde, også badeværelsesrenovering, for boligejere og virksomheder i {site.city} og omegn.</p>
       </div>
       <a class="button button-outline" href={url('#pris')}>Få et uforpligtende tilbud</a>
     </div>
@@ -19,7 +19,7 @@ const services = await allServices();
     <div class="panels" id="panels" data-reveal>
       {areas.map((area, index) => (
         <article class:list={['panel', { 'is-open': index === 0 }]}>
-          <Image src={photo(area.photo)} alt="" width={1100} height={900} fit="cover" />
+          <Image src={photo(area.photo)} alt={area.photoAlt} width={1100} height={900} fit="cover" />
           <button type="button" class="panel-open" aria-expanded={index === 0 ? 'true' : 'false'} aria-controls={`panel-${area.id}`}>
             <span class="visually-hidden">Vis {area.title}</span>
           </button>

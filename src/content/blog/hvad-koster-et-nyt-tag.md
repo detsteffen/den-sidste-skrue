@@ -3,6 +3,7 @@ title: "Hvad koster et nyt tag i 2026? Priser pr. m² for alle tagtyper"
 description: "Et nyt tag koster typisk 600–3.500 kr. pr. m² inkl. moms. Se priser pr. tagtype, hvad der er med, regler for asbest, levetider og krav til isolering."
 answer: "Et nyt tag koster i 2026 typisk 600–1.200 kr. pr. m² for bølgeplader af fibercement, 700–2.000 kr. for stål, 900–1.500 kr. for tagpap, 1.150–2.100 kr. for betontagsten og ca. 900–2.300 kr. for tegl, inkl. montering og moms. Naturskifer koster 1.900–3.500 kr. pr. m². Nedtagning af det gamle tag (100–300 kr. pr. m²), stillads og tagrender kommer ofte oveni. Et eternittag med asbest skal som udgangspunkt fjernes af en autoriseret virksomhed."
 category: toemrerarbejde
+service: tag-og-tagrenovering
 photo: tag
 photoAlt: "Tagkonstruktion af træspær under opførelse mod en blå himmel."
 published: 2026-11-28

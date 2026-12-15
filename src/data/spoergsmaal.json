@@ -1,0 +1,28 @@
+[
+  {
+    "q": "Hvor arbejder I?",
+    "a": "I Aarhus og omegn. Det vil sige inde i byen, men også i for eksempel Åbyhøj, Brabrand, Tilst, Risskov, Viby, Højbjerg, Tranbjerg, Mårslet og Beder. Bor du et andet sted i nærheden, så ring og hør, om vi kan hjælpe."
+  },
+  {
+    "q": "Hvilke opgaver tager I?",
+    "a": "Tømrerarbejde som vinduer og døre, tag, gulve, terrasser og ombygninger, og flisearbejde i køkken, badeværelse, entré og bryggers. Både mindre forbedringer og større renoveringer.",
+    "link": { "path": "vi-udfoerer/", "label": "Se alt, hvad vi udfører" }
+  },
+  {
+    "q": "Arbejder I også for virksomheder?",
+    "a": "Ja, vi arbejder både for boligejere og for erhvervskunder."
+  },
+  {
+    "q": "Hvordan får jeg et tilbud?",
+    "a": "Skriv et par linjer om opgaven i formularen, gerne med billeder, eller ring til os. Så gennemgår vi opgaven, finder den rigtige løsning og sender dig et uforpligtende tilbud."
+  },
+  {
+    "q": "Hvad med VVS og el?",
+    "a": "Det skal laves af autoriserede installatører. Skal der flyttes rør eller stikkontakter, for eksempel i et badeværelse, afstemmer vi rækkefølgen med dem."
+  },
+  {
+    "q": "Hvad koster en tømrer?",
+    "a": "Det afhænger af opgaven, så den rigtige pris får du i et tilbud. Vil du have en fornemmelse af niveauet først, har vi samlet typiske markedspriser på de mest almindelige opgaver.",
+    "link": { "path": "blog/priser/", "label": "Se prisoversigten" }
+  }
+]

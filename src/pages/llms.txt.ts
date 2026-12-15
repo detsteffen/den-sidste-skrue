@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import terms from '../data/ordbog.json';
 import { CATEGORIES, CATEGORY_IDS } from '../lib/blog';
 import { allPosts } from '../lib/posts';
-import { absolute } from '../lib/schema';
+import { absolute, plain } from '../lib/schema';
 import { allServices } from '../lib/services';
 import { site } from '../lib/site';
 
@@ -11,7 +11,7 @@ import { site } from '../lib/site';
 export const GET: APIRoute = async () => {
   const posts = await allPosts();
   const services = (await allServices()).map(({ id, data }) =>
-    `- [${data.heading.replace('\u00ad', '')}](${absolute(`vi-udfoerer/${id}/`)}): ${data.description}`);
+    `- [${plain(data.heading)}](${absolute(`vi-udfoerer/${id}/`)}): ${data.description}`);
   const sections = CATEGORY_IDS.map((id) =>
     [
       `## ${CATEGORIES[id].title}`,
@@ -24,16 +24,26 @@ export const GET: APIRoute = async () => {
   return new Response(
     [
       `# ${site.name}`,
-      `> ${site.trade} i ${site.city} og omegn v/ ${site.owner}: tømrerarbejde, ` +
-        `flisearbejde, også badeværelsesrenovering. Telefon ${site.phone}.`,
+      `> ${site.about}`,
+      [
+        'Fakta:',
+        `- Firma: ${site.name} v/ ${site.owner}, CVR ${site.cvr}.`,
+        '- Tømrerarbejde: vinduer, døre og Velux-vinduer, tag, renovering og ombygning, gulve og træterrasser.',
+        '- Flisearbejde: badeværelser, køkkener og andre gulve og vægge.',
+        '- VVS, el og kloak laves af autoriserede installatører.',
+        `- Område: ${site.city} og omegn, blandt andet ${site.districts.join(', ')}.`,
+        '- Kunder: boligejere og virksomheder, mindre forbedringer og større renoveringer.',
+        `- Kontakt: telefon ${site.phone}, e-mail ${site.email}. Tilbud er uforpligtende og kan bestilles med billeder på ${absolute('#pris')}`,
+        '- Priserne i guiderne er markedspriser med kilde og ikke firmaets egne priser.',
+      ].join('\n'),
       'Siden har guides om priser, regler og forløb, når man skal have lavet ' +
         'badeværelse, fliser eller tømrerarbejde i Danmark. Hver guide har kilder ' +
         'og findes også som Markdown.',
       [
         '## Firmaet',
         `- [Forside og tilbud](${absolute()}): ${site.slogan}. Få et uforpligtende tilbud.`,
-        `- [Vi udfører](${absolute('vi-udfoerer/')}): tømrerarbejde, flisearbejde og badeværelsesrenovering.`,
-        `- [Om os](${absolute('om-os/')}): hvem står bag, og hvordan en opgave forløber.`,
+        `- [Vi udfører](${absolute('vi-udfoerer/')}): alle slags opgaver med en side til hver.`,
+        `- [Om os](${absolute('om-os/')}): hvad firmaet står for, og hvordan en opgave forløber.`,
       ].join('\n'),
       ['## Ydelser', ...services].join('\n'),
       ...sections,
@@ -43,7 +53,7 @@ export const GET: APIRoute = async () => {
       ].join('\n'),
       [
         '## Optional',
-        `- [Alle guides og ordbogen i én fil](${absolute('llms-full.txt')})`,
+        `- [Alle ydelser, guides og ordbogen i én fil](${absolute('llms-full.txt')})`,
       ].join('\n'),
     ].join('\n\n') + '\n',
     { headers: { 'Content-Type': 'text/plain; charset=utf-8' } },

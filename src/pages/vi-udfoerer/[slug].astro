@@ -1,12 +1,19 @@
 ---
 import { Image } from 'astro:assets';
 import { render } from 'astro:content';
+import Faq from '../../components/Faq.astro';
 import PageHead from '../../components/PageHead.astro';
 import PostCard from '../../components/PostCard.astro';
 import Screw from '../../components/Screw.astro';
 import Base from '../../layouts/Base.astro';
 import { allPosts, find } from '../../lib/posts';
-import { absolute, breadcrumbs, business } from '../../lib/schema';
+import {
+  breadcrumbs,
+  business,
+  faqPage,
+  plain,
+  serviceSchema,
+} from '../../lib/schema';
 import { allServices, type Service } from '../../lib/services';
 import { areas, photo, site, url } from '../../lib/site';
 
@@ -27,49 +34,29 @@ const { service, services } = Astro.props;
 const { data } = service;
 const { Content } = await render(service);
 const area = areas.find(({ id }) => id === data.area)!;
-const areaName = area.title.replace('\u00ad', '');
+const areaName = area.title.toLowerCase();
 const siblings = services.filter(
   (other) => other.data.area === data.area && other.id !== service.id,
 );
 const posts = await allPosts();
 const guides = data.guides.map((id) => find(posts, id));
-const path = `vi-udfoerer/${service.id}/`;
-const name = data.title.replace('\u00ad', '');
-const heading = data.heading.replace('\u00ad', '');
+const name = plain(data.title);
 
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
     business,
-    {
-      '@type': 'Service',
-      '@id': absolute(`${path}#ydelse`),
-      name: heading,
-      serviceType: name,
-      description: data.description,
-      url: absolute(path),
-      provider: { '@id': business['@id'] },
-      areaServed: { '@type': 'City', name: site.city },
-    },
+    serviceSchema(service),
     breadcrumbs([
       { path: 'vi-udfoerer/', name: 'Vi udfører' },
-      { path, name },
+      { path: `vi-udfoerer/${service.id}/`, name },
     ]),
-    ...(data.faq.length
-      ? [{
-          '@type': 'FAQPage',
-          mainEntity: data.faq.map(({ q, a }) => ({
-            '@type': 'Question',
-            name: q,
-            acceptedAnswer: { '@type': 'Answer', text: a },
-          })),
-        }]
-      : []),
+    ...(data.faq.length ? [faqPage(data.faq)] : []),
   ],
 };
 ---
 
-<Base title={`${heading} – ${site.name}`} description={data.description} schema={schema}>
+<Base title={plain(data.heading)} description={data.description} schema={schema}>
   <section class="section section-top">
     <div class="wrap service-hero">
       <PageHead
@@ -109,8 +96,8 @@ const schema = {
           </ul>
         </div>
         {siblings.length > 0 && (
-          <nav class="service-siblings" aria-label={`Andet ${areaName.toLowerCase()}`}>
-            <h2>Andet {areaName.toLowerCase()}</h2>
+          <nav class="service-siblings" aria-label={`Andet ${areaName}`}>
+            <h2>Andet {areaName}</h2>
             <ul>
               {siblings.map((other) => (
                 <li><a href={url(`vi-udfoerer/${other.id}/`)}>{other.data.title}</a></li>
@@ -125,20 +112,11 @@ const schema = {
           <Content />
         </div>
 
-        {data.faq.length > 0 && (
-          <section class="faq" id="spoergsmaal">
-            <h2>Ofte stillede spørgsmål</h2>
-            {data.faq.map(({ q, a }) => (
-              <div class="faq-item">
-                <h3>{q}</h3>
-                <p>{a}</p>
-              </div>
-            ))}
-            {data.faq.some(({ a }) => a.includes(' kr.')) && (
-              <p class="faq-note">Priserne er markedsestimater fra vores guides og ikke et tilbud.</p>
-            )}
-          </section>
-        )}
+        <Faq faq={data.faq}>
+          {data.faq.some(({ a }) => a.includes(' kr.')) && (
+            <p class="faq-note">Priserne er markedsestimater fra vores guides og ikke et tilbud.</p>
+          )}
+        </Faq>
 
         <aside class="article-cta">
           <h2>Har du en opgave til os?</h2>

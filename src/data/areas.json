@@ -3,12 +3,14 @@
     "id": "toemrerarbejde",
     "title": "Tømrerarbejde",
     "summary": "Fra et enkelt vindue til en hel ombygning. Vi tager os af træværket, ude og inde.",
-    "photo": "terrasse"
+    "photo": "terrasse",
+    "photoAlt": "Terrasse langs et hus med træbeklædning og store vinduer"
   },
   {
     "id": "flisearbejde",
     "title": "Flisearbejde",
     "summary": "Fliser bliver siddende i mange år, så opdeling, fuger og afslutninger skal være i orden fra start. Også når hele badeværelset skal laves om.",
-    "photo": "badevaerelse-2"
+    "photo": "badevaerelse-2",
+    "photoAlt": "Badeværelse med grå fliser, brusevæg af glas og to håndvaske"
   }
 ]

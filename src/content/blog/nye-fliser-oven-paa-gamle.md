@@ -3,6 +3,7 @@ title: "Kan man lægge nye fliser oven på de gamle?"
 description: "Fliser på fliser kan fungere på faste, tørre flader, men sjældent i et badeværelse. Her er kravene, forberedelsen, asbestrisikoen og alternativerne."
 answer: "Ja, i et tørt rum kan nye fliser lægges oven på gamle, hvis de gamle sidder helt fast, underlaget er plant, og fliserne rengøres og primes med en primer til tætte underlag. I et badeværelse går det sjældent: SBi-anvisning 252 anbefaler en ny membran, når fliserne skiftes, faldet mod afløbet skal være 1–2 %, og gulvafløbet må ikke bare forhøjes. Fliseklæb fra før ca. 1980 kan indeholde asbest."
 category: fliser
+service: fliser-paa-gulv-og-vaeg
 photo: badevaerelse-2
 photoAlt: "Badeværelse med grå fliser, bruseniche med glasdør og hvidt møbel med to håndvaske."
 published: 2026-11-28

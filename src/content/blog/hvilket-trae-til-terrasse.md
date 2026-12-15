@@ -3,6 +3,7 @@ title: "Hvilket træ skal du vælge til terrassen? Holdbarhed, pris og pleje"
 description: "Trykimprægneret, lærk, thermowood, hårdttræ eller komposit? Se holdbarhed, pris og pleje for hver træsort, og hvordan du bygger terrassen, så den holder."
 answer: "Trykimprægneret fyr er billigst; vælg NTR-klasse AB til brædder over jorden og NTR A til dele med jordkontakt. Lærk og douglas er også billige, men holder kortere. Thermowood og acetyleret træ er modificeret uden giftige kemikalier og holder længere end ubehandlet fyr. Hårdttræ som ipé og cumaru holder 25–40 år, men koster mest – vælg FSC- eller PEFC-mærket. Komposit holder 25–30 år. Alle typer kræver luft under brædderne, afstand til jorden og rustfri skruer."
 category: toemrerarbejde
+service: traeterrasser
 photo: terrasse
 photoAlt: "Terrasse med lange smalle brædder langs et hus med store glaspartier og træbeklædning."
 published: 2026-11-28

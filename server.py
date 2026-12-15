@@ -39,6 +39,7 @@ _MAX_FILES = 8
 _MAX_FILE_BYTES = 10 * 1024 * 1024
 _MAX_BODY_BYTES = _MAX_FILES * _MAX_FILE_BYTES + 1024 * 1024
 _RESEND_URL = 'https://api.resend.com/emails'
+_SITE_URL = 'https://densidsteskrue.dk'
 # Exchange Online refuses mails above about 35 MB and base64 adds a third,
 # so the files are spread over as many mails as it takes.
 _MAX_MAIL_FILE_BYTES = 20 * 1024 * 1024
@@ -216,6 +217,23 @@ class _Handler(http.server.SimpleHTTPRequestHandler):
         '.webp': 'image/webp',
         '.woff2': 'font/woff2',
     }
+
+    def send_response(self, code, message=None):
+        """Adds the headers browsers and search engines need to a file."""
+        super().send_response(code, message)
+        if code != http.HTTPStatus.OK:
+            return
+        # Files in _astro/ and links with ?v= get a new address when their
+        # content changes; everything else is checked on each visit.
+        hashed = self.path.startswith('/_astro/') or '?v=' in self.path
+        self.send_header(
+            'Cache-Control',
+            'public, max-age=31536000, immutable' if hashed else 'no-cache')
+        # The Markdown copy of a guide is for AI assistants; search engines
+        # should show the page itself.
+        page, extension = os.path.splitext(self.path)
+        if extension == '.md':
+            self.send_header('Link', f'<{_SITE_URL}{page}/>; rel="canonical"')
 
     def send_error(self, code, message=None, explain=None):
         """Answers a missing page with the site's own 404 page."""

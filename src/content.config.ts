@@ -1,4 +1,4 @@
-import { defineCollection } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { CATEGORY_IDS } from './lib/blog';
@@ -25,6 +25,8 @@ const blog = defineCollection({
     /** The short answer shown first, and the part AI answers quote. */
     answer: z.string(),
     category: z.enum(CATEGORY_IDS),
+    /** The service the guide sends readers on to; Vi udfører without one. */
+    service: reference('services').optional(),
     photo: z.enum(PHOTOS),
     photoAlt: z.string(),
     published: z.coerce.date(),
@@ -55,6 +57,8 @@ const services = defineCollection({
     includes: z.array(z.string()),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     guides: z.array(z.string()),
+    /** The day the text last changed, for the sitemap. */
+    updated: z.coerce.date(),
   }),
 });
 

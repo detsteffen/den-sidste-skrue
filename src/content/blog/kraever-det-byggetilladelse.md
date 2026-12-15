@@ -3,6 +3,7 @@ title: "Kræver det byggetilladelse? Carport, skur, terrasse og tilbygning"
 description: "Carport, skur og overdækning på i alt 50 m² kræver normalt ikke byggetilladelse, men en tilbygning gør. Se reglerne i BR18, afstand til skel og gebyr i Aarhus."
 answer: "Garager, carporte, skure, drivhuse og overdækkede terrasser kræver ikke byggetilladelse, hvis de tilsammen højst fylder 50 m² på grunden, står på terræn, ikke er bygget ind under husets tag og overholder skelreglerne. En tilbygning, en kvist der giver mere etageareal, en tagetage der tages i brug til beboelse og en ændret brug, fx fra udhus til bolig, kræver byggetilladelse. Nye vinduer i et parcelhus gør ikke. En lokalplan kan stramme reglerne."
 category: foer-du-gaar-i-gang
+service: renovering-og-ombygning
 photo: gavl
 photoAlt: "Husgavl med lodret træbeklædning, et lille vindue og tegltag."
 published: 2026-11-28

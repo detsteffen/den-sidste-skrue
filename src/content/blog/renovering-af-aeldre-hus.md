@@ -3,6 +3,7 @@ title: "Renovering af ældre hus: hvor skal du starte?"
 description: "Start med tag, fugt og vinduer, tag så installationerne og til sidst overfladerne. Se rækkefølgen, regler for asbest og PCB og hvor stor en buffer du skal have."
 answer: "Start med klimaskærmen – tag, facader, vinduer og fugt – så huset er tæt, før du bruger penge indenfor. Tag derefter installationerne (el, vand, varme og afløb) og til sidst overflader som gulve, køkken og maling. Er huset opført før 1990, skal der laves en forundersøgelse for asbest, og fra perioden 1950–1977 også for PCB. Bærende vægge må kun ændres efter en ingeniørs beregning. Sæt 10–20 % af budgettet af til uforudsete udgifter."
 category: toemrerarbejde
+service: renovering-og-ombygning
 photo: gavl
 photoAlt: "Husgavl med lodret træbeklædning, et lille vindue og tegltag."
 published: 2026-11-28

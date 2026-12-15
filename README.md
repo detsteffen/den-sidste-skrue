@@ -23,6 +23,7 @@ in a folder under `leads/`.
 | Company name, phone, e-mail, CVR, Instagram, `indexable` | `src/data/site.json` |
 | Work areas | `src/data/areas.json` |
 | Services, one page each under `/vi-udfoerer/` | `src/content/services/` |
+| Questions and answers on the front page | `src/data/spoergsmaal.json` |
 | Customer reviews | `src/data/reviews.json` |
 | Photos | `src/assets/fotos/` |
 | Pages | `src/pages/` |
@@ -30,6 +31,8 @@ in a folder under `leads/`.
 | The sections of the front page | `src/components/` |
 | The photos in the arch at the top of the front page | `slides` in `src/components/Hero.astro` |
 | Styles and behaviour | `public/styles.css`, `public/app.js` |
+| Icons, logo for search engines, image for shared links | `public/favicon.*`, `apple-touch-icon.png`, `logo.png`, `og.png` |
+| Structured data about the firm and its services | `src/lib/schema.ts` |
 | Blog posts | `src/content/blog/<slug>.md` |
 | Blog topics and their texts | `src/lib/blog.ts` |
 | The glossary | `src/data/ordbog.json` |
@@ -63,14 +66,36 @@ in a folder under `leads/`.
 - **Add or change a service:** each Markdown file in `src/content/services/`
   is a page at `/vi-udfoerer/<file name>/` and a row on Vi udfører and the
   front page. The frontmatter holds the list text (`title`, `summary`), the
-  page head (`heading`, `lead`, `photo`), `includes`, `faq` and `guides`
-  (blog slugs; the build fails if one does not exist). `area` and `order`
-  decide where it is listed. The body is the running text; link to guides
-  root-relative. A guide named in `guides` links back to the service.
+  page head (`heading`, `lead`, `photo`), `description` (for Google),
+  `updated` (the day the text last changed, used in the sitemap),
+  `includes`, `faq` and `guides` (blog slugs; the build fails if one does
+  not exist). `area` and `order` decide where it is listed. The body is the
+  running text; link to guides and other services root-relative. A guide
+  links back to the service named in its own `service` field.
 - **Search engines:** with `indexable` set to `true` in `src/data/site.json`,
   pages may be indexed, but only in a build for `domain` (the server's
   `SITE_URL`). The GitHub Pages copy and local builds always carry
   `noindex`, so Google never sees the site twice.
+
+## Search engines and AI assistants
+
+- The front page is the page for "tømrer i Aarhus", and each service page is
+  the page for its own kind of job. Do not add near-identical pages per
+  district. Texts are written the way Kasper talks to a customer, and only
+  promise what the firm can stand behind.
+- **Fixed texts:** the slogan, the paragraph "Vi mener, at godt håndværk …"
+  on the front page and the two first paragraphs on Om os are Kasper's own.
+  Do not change a word or a comma in them.
+- A page passes only its own title to `Base`, which adds the firm's name.
+- The sitemap is `https://densidsteskrue.dk/sitemap.xml`, the only address to
+  submit in Google Search Console. Services and posts take their date from
+  `updated`; the other pages have theirs in `PAGES` in
+  `src/pages/sitemap.xml.ts`, so change it when a page changes.
+- `server.py` lets browsers keep hashed files for a year, and names the real
+  page as canonical for each Markdown copy.
+- **IndexNow:** after a release with changed pages, run
+  `node deploy/indexnow.mjs` to tell Bing and the search engines that share
+  with it. The key file in `public/` is public by design.
 
 ## Blog
 
@@ -83,7 +108,8 @@ built from: `title` (the question, as people search for it),
 `description` (for Google), `answer` (the short answer at the top, written
 to be quoted on its own), `facts`, `faq`, `sources`, `related` (slugs of
 other posts), `category` (one of the ids in `src/lib/blog.ts`), `photo`
-(a file name in `src/assets/fotos/`) and the dates. The build fails if a
+(a file name in `src/assets/fotos/`), the dates and, where one fits,
+`service` (the service page the post links to). The build fails if a
 field is missing or a `related` slug does not exist. In the body, link to
 other pages root-relative (`/blog/tilbud-eller-overslag/`, `/#pris`); the
 base path is added when the site is built.
@@ -92,8 +118,8 @@ What the build makes from them, besides the pages:
 
 - structured data on every post (article, breadcrumbs, FAQ, and the firm as
   author and publisher), a glossary marked up as defined terms;
-- `llms.txt` and `llms-full.txt` at the site root, a plain Markdown copy of
-  every post at `/blog/<slug>.md`, an RSS feed at `/blog/rss.xml`, and every
+- `llms.txt` and `llms-full.txt` at the site root (both also cover the firm
+  and its services), a plain Markdown copy of every post at `/blog/<slug>.md`, an RSS feed at `/blog/rss.xml`, and every
   post in `sitemap.xml` with its date.
 
 Crawlers only read `robots.txt` and `llms.txt` at the root of a domain, so

@@ -3,6 +3,7 @@ title: "Cementfuge eller epoxyfuge: hvad skal du vælge?"
 description: "Cementfuge er billig og nem, epoxyfuge er tæt og tåler kemi. Sammenligning af egenskaber, fugebredde, pris, rengøring, imprægnering og silikonefuger."
 answer: "Cementfuge er standard i de fleste badeværelser: den er billig – fx ca. 85 kr. for 5 kg – nem at lægge og findes til fuger på 2–20 mm. Epoxyfuge er vandtæt, tåler syre, baser og fedt og er let at holde ren, men sværere at lægge. Ingen af dem erstatter membranen, som er den egentlige vandtætning. Silikonefugerne i hjørner og overgange bør tjekkes årligt og som tommelfingerregel skiftes cirka hvert 5. år."
 category: fliser
+service: fliser-paa-gulv-og-vaeg
 photo: fliser
 photoAlt: "Hvide, rektangulære vægfliser med smalle, mørke fuger."
 published: 2026-11-28

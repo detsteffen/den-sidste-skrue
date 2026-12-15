@@ -4,20 +4,36 @@ import { readFileSync } from 'node:fs';
 import Logo from '../components/Logo.astro';
 import Rings from '../components/Rings.astro';
 import Screw from '../components/Screw.astro';
+import { absolute } from '../lib/schema';
+import { allServices } from '../lib/services';
 import { site, url } from '../lib/site';
 
 interface Props {
+  /** The page's own title; the firm's name is added after it. */
   title: string;
   description: string;
   /** Structured data for search engines, as a schema.org object. */
   schema?: Record<string, unknown>;
-  /** Full address of the picture shown when the page is shared. */
+  /** Full address of the 1200 × 630 picture shown when the page is shared. */
   image?: string;
+  /** Address of a plain Markdown copy, for AI assistants. */
+  markdown?: string;
+  /** Keeps a page that nobody should find by searching out of the index. */
+  noindex?: boolean;
   /** Dates for a blog post, which also marks the page as an article. */
   article?: { published: Date; updated: Date };
 }
 
-const { title, description, schema, image, article } = Astro.props;
+const {
+  description,
+  schema,
+  image = absolute('og.png'),
+  markdown,
+  noindex = false,
+  article,
+} = Astro.props;
+const title = `${Astro.props.title} | ${site.name}`;
+const services = await allServices();
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // A hash of the file in its address makes browsers fetch a changed file
 // at once instead of reusing the copy they cached before a deploy.
@@ -27,13 +43,12 @@ const versioned = (file: string) => {
 };
 // Only the build for the real domain may be indexed; the preview copy on
 // GitHub Pages and local builds would otherwise compete with it.
-const indexable = site.indexable && Astro.site?.hostname === site.domain;
+const indexable =
+  !noindex && site.indexable && Astro.site?.hostname === site.domain;
 const nav = [
   { href: 'om-os/', label: 'Om os' },
   { href: 'vi-udfoerer/', label: 'Vi udfører' },
 ];
-const mark =
-  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23DC5A1F' fill-rule='evenodd' d='M0 50a50 50 0 1 0 100 0a50 50 0 1 0 -100 0ZM44.8 18A5.5 5.5 0 0 1 55.2 18L58.5 27.5A6 6 0 0 0 65.3 31.4L75.1 29.5A5.5 5.5 0 0 1 80.3 38.5L73.8 46.1A6 6 0 0 0 73.8 53.9L80.3 61.5A5.5 5.5 0 0 1 75.1 70.5L65.3 68.6A6 6 0 0 0 58.5 72.5L55.2 82A5.5 5.5 0 0 1 44.8 82L41.5 72.5A6 6 0 0 0 34.7 68.6L24.9 70.5A5.5 5.5 0 0 1 19.7 61.5L26.2 53.9A6 6 0 0 0 26.2 46.1L19.7 38.5A5.5 5.5 0 0 1 24.9 29.5L34.7 31.4A6 6 0 0 0 41.5 27.5L44.8 18Z'/%3E%3C/svg%3E";
 ---
 
 <!doctype html>
@@ -52,12 +67,18 @@ const mark =
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {image && <meta property="og:image" content={image} />}
-    {image && <meta name="twitter:card" content="summary_large_image" />}
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     {article && <meta property="article:published_time" content={article.published.toISOString()} />}
     {article && <meta property="article:modified_time" content={article.updated.toISOString()} />}
-    <link rel="icon" href={mark} />
+    <link rel="icon" href={url('favicon.ico')} sizes="48x48" />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url('apple-touch-icon.png')} />
+    <link rel="sitemap" href={url('sitemap.xml')} />
     <link rel="alternate" type="application/rss+xml" title={`Råd og guides fra ${site.name}`} href={url('blog/rss.xml')} />
+    {markdown && <link rel="alternate" type="text/markdown" href={markdown} />}
     <link rel="preload" href={url('fonts/archivo-latin-wdth-normal.woff2')} as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href={versioned('styles.css')} />
     <script is:inline>document.documentElement.classList.add('js');</script>
@@ -133,6 +154,14 @@ const mark =
             <h2>Kontakt</h2>
             <p><a href={`tel:${site.phoneHref}`}>{site.phone}</a></p>
             <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+          </div>
+          <div>
+            <h2>Vi udfører</h2>
+            <ul>
+              {services.map(({ id, data }) => (
+                <li><a href={url(`vi-udfoerer/${id}/`)}>{data.title}</a></li>
+              ))}
+            </ul>
           </div>
           <div>
             <h2>Sider</h2>

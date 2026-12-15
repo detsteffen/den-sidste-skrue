@@ -8,8 +8,8 @@ import Seal from './Seal.astro';
 // The photos in the arch show the range of work, each named by its label.
 const slides = [
   { photo: 'opmaerkning', label: 'Tømrerarbejde', alt: 'Et bræt bliver mærket op med blyant' },
-  { photo: 'terrasse', label: 'Træterrasser', alt: 'Træterrasse ved et hus' },
-  { photo: 'badevaerelse-2', label: 'Flisearbejde', alt: 'Badeværelse med fliser på gulv og væg' },
+  { photo: 'terrasse', label: 'Træterrasser', alt: 'Terrasse langs et hus med træbeklædning og store vinduer' },
+  { photo: 'badevaerelse-2', label: 'Flisearbejde', alt: 'Badeværelse med grå fliser, brusevæg af glas og to håndvaske' },
   { photo: 'vinduer', label: 'Vinduer og døre', alt: 'Trævindue set indefra' },
 ];
 const facts = [
@@ -22,7 +22,8 @@ const facts = [
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1>{site.slogan}.</h1>
+      <h1>Tømrerarbejde i {site.city} og omegn</h1>
+      <p class="hero-slogan">{site.slogan}.</p>
       <div class="lead">
         <p>{site.name} er et tømrerfirma i {site.city}. Vi laver tømrerarbejde, flisearbejde og badeværelsesrenoveringer for erhvervskunder og boligejere – fra mindre forbedringer til større renoveringer.</p>
         <p>Vi mener, at godt håndværk handler om mere end det, vi bygger. Det handler også om den tillid, vi skaber, og den oplevelse, vi giver vores kunder helt til den sidste skrue.</p>
@@ -39,7 +40,7 @@ const facts = [
       <div class="arch" id="slides">
         {slides.map((slide, index) => (
           <figure class:list={['slide', { 'is-current': index === 0 }]}>
-            <Image src={photo(slide.photo)} alt={slide.alt} width={1040} height={1230} widths={[560, 1040]} sizes="(max-width: 820px) 90vw, 500px" fit="cover" loading={index === 0 ? 'eager' : 'lazy'} />
+            <Image src={photo(slide.photo)} alt={slide.alt} width={1040} height={1230} widths={[560, 1040]} sizes="(max-width: 820px) 90vw, 500px" fit="cover" loading={index === 0 ? 'eager' : 'lazy'} fetchpriority={index === 0 ? 'high' : undefined} />
             <figcaption>{slide.label}</figcaption>
           </figure>
         ))}

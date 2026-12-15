@@ -3,6 +3,7 @@ title: "Hvad koster en træterrasse pr. m² i 2026?"
 description: "En træterrasse koster typisk 800–3.000 kr. pr. m² inkl. montering og moms. Se priser pr. træsort, underkonstruktion, trapper og hvad der ellers påvirker prisen."
 answer: "En færdig træterrasse i terrænhøjde koster i 2026 typisk 800–1.300 kr. pr. m² i trykimprægneret fyr, 1.000–1.700 kr. i lærk eller douglas, 1.300–2.000 kr. i thermowood, 1.200–2.200 kr. i komposit og 1.500–3.000 kr. i hårdttræ som ipé og cumaru, inkl. montering. Hævet konstruktion, trapper, rækværk, belysning og bortskaffelse af en gammel terrasse kommer oveni. Bygger du selv, koster materialerne ca. 400–1.500 kr. pr. m² inkl. moms."
 category: toemrerarbejde
+service: traeterrasser
 photo: terrasse
 photoAlt: "Terrasse med lange smalle brædder langs et hus med store glaspartier og træbeklædning."
 published: 2026-11-28

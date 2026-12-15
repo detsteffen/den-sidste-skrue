@@ -3,6 +3,7 @@ title: "Regler for vådrum: det skal være i orden i et nyt badeværelse"
 description: "BR18 § 339 og SBi-anvisning 252 forklaret: vådzone, membran, fald mod gulvafløb, vådrumsplader og ventilation i et nyt badeværelse."
 answer: "Et badeværelse er et vådrum og skal opfylde bygningsreglementet BR18 § 339: gulv og vægge i den vandbelastede del skal være vandtætte, vand på gulvet skal løbe til et gulvafløb, og der må ikke være rørgennemføringer i gulvet der. Hvordan det gøres, står i SBi-anvisning 252 Vådrum: membran fra et godkendt system, 1–2 % fald i bruseområdet, 30 mm fra afløbets overkant til vandtætningen ved døren og mindst 15 l/s udsugning."
 category: badevaerelse
+service: badevaerelsesrenovering
 photo: fliser
 photoAlt: "Hvide, rektangulære vægfliser lagt i forbandt med mørke fuger."
 published: 2026-11-28

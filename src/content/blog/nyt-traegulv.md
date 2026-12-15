@@ -3,6 +3,7 @@ title: "Nyt trægulv: plankegulv, parket eller lamelgulv?"
 description: "Plankegulv, parket, lamelgulv eller laminat? Se forskellene, lægning på beton og strøer, fugtspærre, gulvvarme, pris pr. m² i 2026 og tidsforbrug."
 answer: "Et massivt plankegulv kan slibes mange gange og fastgøres på strøer. Lamelgulv har et slidlag af træ på 2–12 mm og kan lægges svømmende, limes eller sømmes. Laminat har en plastoverflade og kan ikke slibes. Lagt inkl. materialer koster laminat 300–700 kr. pr. m², lamelparket 600–1.100 kr. og massivt træ 1.100–2.000 kr. inkl. moms (2026). På beton skal der fugtspærre, fx 0,20 mm PE-folie, hvis betonen er for fugtig, og med gulvvarme må overfladen normalt højst blive 27 °C."
 category: toemrerarbejde
+service: gulvlaegning
 photo: gulve
 photoAlt: "Trægulv af stavparket lagt i sildebensmønster."
 published: 2026-11-28

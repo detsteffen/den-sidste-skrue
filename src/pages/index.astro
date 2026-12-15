@@ -1,22 +1,35 @@
 ---
 import Areas from '../components/Areas.astro';
+import GoodToKnow from '../components/GoodToKnow.astro';
 import Hero from '../components/Hero.astro';
 import Instagram from '../components/Instagram.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import Reviews from '../components/Reviews.astro';
+import questions from '../data/spoergsmaal.json';
 import Base from '../layouts/Base.astro';
-import { business } from '../lib/schema';
+import { business, faqPage, offerCatalog, website } from '../lib/schema';
+import { allServices } from '../lib/services';
 import { site } from '../lib/site';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { ...business, hasOfferCatalog: offerCatalog(await allServices()) },
+    website,
+    faqPage(questions),
+  ],
+};
 ---
 
 <Base
-  title={`Tømrer i ${site.city} – ${site.name}`}
-  description={`${site.slogan}. Tømrerarbejde, flisearbejde og badeværelsesrenovering i ${site.city} og omegn. Få et uforpligtende tilbud.`}
-  schema={{ '@context': 'https://schema.org', ...business }}
+  title={`Tømrer i ${site.city}`}
+  description={`${site.name} udfører tømrer- og flisearbejde i ${site.city} og omegn. Vi lægger vægt på ordentligt håndværk, kvalitet og en god kundeoplevelse.`}
+  schema={schema}
 >
   <Hero />
   <QuoteForm />
   <Reviews />
   <Instagram />
   <Areas />
+  <GoodToKnow />
 </Base>

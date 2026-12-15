@@ -3,6 +3,7 @@ title: "Fliser til badeværelset: sådan vælger du de rigtige"
 description: "Porcelæn, keramik eller natursten? Sådan vælger du fliser til badeværelset: skridsikkerhed (R10, klasse B), format, underlag, overflade og pris pr. m²."
 answer: "Til badeværelsesgulvet er porcelænsfliser det sikre valg: de suger højst 0,5 % vand og tåler både vand og afkalkning. Vælg en mat eller let ru overflade. Der er ingen faste danske regler for skridsikkerhed i private badeværelser, men R10 på gulvet og en flise testet barfodet i klasse B i brusenichen er et fornuftigt udgangspunkt. Store fliser kræver et plant underlag med højst 2 mm afvigelse på 2 m. Almindelige fliser koster ca. 90–450 kr./m² inkl. moms."
 category: fliser
+service: badevaerelsesrenovering
 photo: badevaerelse
 photoAlt: "Lyst badeværelse med fritstående badekar, grå gulvfliser og hvid håndvask."
 published: 2026-11-28

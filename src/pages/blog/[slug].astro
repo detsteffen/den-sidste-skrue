@@ -1,13 +1,13 @@
 ---
 import { getImage, Image } from 'astro:assets';
-import { render } from 'astro:content';
+import { getEntry, render } from 'astro:content';
+import Faq from '../../components/Faq.astro';
 import PostCard from '../../components/PostCard.astro';
 import Screw from '../../components/Screw.astro';
 import Base from '../../layouts/Base.astro';
 import { CATEGORIES, danishDate, readingMinutes } from '../../lib/blog';
 import { allPosts, find, type Post } from '../../lib/posts';
-import { absolute, breadcrumbs, business } from '../../lib/schema';
-import { allServices } from '../../lib/services';
+import { absolute, breadcrumbs, business, faqPage } from '../../lib/schema';
 import { photo, site, url } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -30,8 +30,7 @@ const category = CATEGORIES[data.category];
 const path = `blog/${post.id}/`;
 const day = (date: Date) => date.toISOString().slice(0, 10);
 const related = data.related.map((id) => find(posts, id));
-const service = (await allServices()).find(
-  (candidate) => candidate.data.guides.includes(post.id));
+const service = data.service && (await getEntry(data.service));
 const contents = [
   ...headings.filter(({ depth }) => depth === 2),
   ...(data.faq.length ? [{ slug: 'spoergsmaal', text: 'Ofte stillede spørgsmål' }] : []),
@@ -76,25 +75,17 @@ const schema = {
       { path: `blog/emne/${data.category}/`, name: category.name },
       { path, name: data.title },
     ]),
-    ...(data.faq.length
-      ? [{
-          '@type': 'FAQPage',
-          mainEntity: data.faq.map(({ q, a }) => ({
-            '@type': 'Question',
-            name: q,
-            acceptedAnswer: { '@type': 'Answer', text: a },
-          })),
-        }]
-      : []),
+    ...(data.faq.length ? [faqPage(data.faq)] : []),
   ],
 };
 ---
 
 <Base
-  title={`${data.title} – ${site.name}`}
+  title={data.title}
   description={data.description}
   schema={schema}
   image={shareImageUrl}
+  markdown={url(`blog/${post.id}.md`)}
   article={{ published: data.published, updated: data.updated }}
 >
   <article class="article">
@@ -158,17 +149,7 @@ const schema = {
             <Content />
           </div>
 
-          {data.faq.length > 0 && (
-            <section class="faq" id="spoergsmaal">
-              <h2>Ofte stillede spørgsmål</h2>
-              {data.faq.map(({ q, a }) => (
-                <div class="faq-item">
-                  <h3>{q}</h3>
-                  <p>{a}</p>
-                </div>
-              ))}
-            </section>
-          )}
+          <Faq faq={data.faq} />
 
           <section class="sources" id="kilder">
             <h2>Kilder</h2>
@@ -193,11 +174,11 @@ const schema = {
               <a class="button button-paper" href={url('#pris')}>Få et uforpligtende tilbud</a>
               <a class="button button-ghost" href={`tel:${site.phoneHref}`}>Ring: {site.phone}</a>
             </div>
-            {service && (
-              <p class="article-cta-service">
-                Se, hvad vi laver: <a href={url(`vi-udfoerer/${service.id}/`)}>{service.data.heading}</a>
-              </p>
-            )}
+            <p class="article-cta-service">
+              Se, hvad vi laver: {service
+                ? <a href={url(`vi-udfoerer/${service.id}/`)}>{service.data.heading}</a>
+                : <a href={url('vi-udfoerer/')}>{site.trade} i {site.city}</a>}
+            </p>
           </aside>
         </div>
       </div>

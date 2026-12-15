@@ -3,6 +3,7 @@ title: "Lille badeværelse: løsninger, der giver mere plads"
 description: "Sådan får du mere plads i et lille badeværelse: glasvæg i stedet for kabine, væghængt toilet, nicher, store fliser, godt lys og de regler, der gælder."
 answer: "Et lille badeværelse får mest plads med en bruseplads uden kabine, fx en fast glasvæg eller glasdøre, der kan foldes ind mod væggen, et væghængt toilet med indbygningscisterne, vægmonterede møbler og et spejlskab med lys. Er rummet under 3,25 m² eller højst 1,3 m bredt, regnes alle vægge som vådzone og skal være vandtætte helt op til loftet. Døren bør åbne udad, og rummet skal kunne ventileres, fx med mekanisk udsugning på mindst 15 l/s."
 category: badevaerelse
+service: badevaerelsesrenovering
 photo: badevaerelse-2
 photoAlt: "Badeværelse med grå fliser, bruseniche med glasvæg, toilet og dobbelt håndvask."
 published: 2026-11-28

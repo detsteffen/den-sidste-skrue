@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import PageHead from '../../components/PageHead.astro';
 import Base from '../../layouts/Base.astro';
+import { absolute, breadcrumbs, business, offerCatalog } from '../../lib/schema';
 import { allServices } from '../../lib/services';
 import { areas, photo, site, url } from '../../lib/site';
 
@@ -10,19 +11,35 @@ const servicesIn = (areaId: string) =>
   services.filter((service) => service.data.area === areaId);
 
 const number = (index: number) => String(index + 1).padStart(2, '0');
+const title = `${site.trade} i ${site.city}`;
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { ...business, hasOfferCatalog: offerCatalog(services) },
+    {
+      '@type': 'CollectionPage',
+      name: title,
+      url: absolute('vi-udfoerer/'),
+      inLanguage: 'da-DK',
+      about: { '@id': business['@id'] },
+    },
+    breadcrumbs([{ path: 'vi-udfoerer/', name: 'Vi udfører' }]),
+  ],
+};
 ---
 
 <Base
-  title={`Vi udfører – ${site.name}`}
-  description={`Tømrerarbejde og flisearbejde i ${site.city} og omegn: vinduer og døre, tag, renovering, gulve, terrasser, fliser og badeværelsesrenovering.`}
+  title={title}
+  description="Vinduer og døre, tag, gulve, terrasser, ombygning, fliser og badeværelser. Se, hvad vi laver i Aarhus og omegn, og find den opgave, der ligner din."
+  schema={schema}
 >
   <section class="section section-top">
     <div class="wrap">
-      <PageHead title="Vi udfører" lead={`Tømrerarbejde og flisearbejde for boligejere i ${site.city} og omegn. Find den opgave, der ligner din, og få et uforpligtende tilbud.`} />
+      <PageHead title={title} name="Vi udfører" lead={`For boligejere og virksomheder i ${site.city} og omegn. Find den opgave, der ligner din, og få et uforpligtende tilbud.`} />
       <nav class="area-tiles" aria-label="Områder" data-reveal>
         {areas.map((area, index) => (
           <a class="area-tile" href={`#${area.id}`}>
-            <Image src={photo(area.photo)} alt="" width={1200} height={750} widths={[640, 1200]} sizes="(max-width: 560px) 100vw, 600px" fit="cover" />
+            <Image src={photo(area.photo)} alt={area.photoAlt} width={1200} height={750} widths={[640, 1200]} sizes="(max-width: 560px) 100vw, 600px" fit="cover" />
             <span class="area-tile-text">
               <span class="area-number">{number(index)}</span>
               <strong>{area.title}</strong>

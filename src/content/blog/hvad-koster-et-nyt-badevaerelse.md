@@ -3,6 +3,7 @@ title: "Hvad koster et nyt badeværelse i 2026? Priser pr. m² og eksempler"
 description: "Et nyt badeværelse koster typisk 30.000–40.000 kr. pr. m² inkl. moms i 2026. Se priser for 3–10 m², hvad der driver prisen, og hvad der ikke er med."
 answer: "En totalrenovering af et badeværelse koster typisk 30.000–40.000 kr. pr. m² inkl. moms i 2026, når nedrivning, membran, VVS, el, fliser og sanitet er med. Et badeværelse på cirka 6 m² lander oftest på 150.000–250.000 kr., og 4–5 m² på cirka 120.000–200.000 kr. Laver du badeværelse i et rum, der ikke var vådrum før, kan prisen nå 50.000 kr. pr. m². En opfriskning uden ny membran koster 5.000–8.000 kr. pr. m²."
 category: badevaerelse
+service: badevaerelsesrenovering
 photo: badevaerelse
 photoAlt: "Lyst badeværelse med fritstående badekar, grå gulvfliser og håndvask på et hvidt skab."
 published: 2026-11-28

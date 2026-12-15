@@ -3,6 +3,7 @@ title: "Badeværelsesrenovering trin for trin: forløb og tidsplan"
 description: "En badeværelsesrenovering tager typisk omkring 6 uger. Se forløbet fra nedrivning til aflevering, tørretiderne og hvordan du klarer dig uden bad."
 answer: "En totalrenovering af et badeværelse tager typisk omkring 6 uger fra nedrivning, til du kan bruge rummet igen. Forløbet er: nedrivning, nye rør og el, opbygning af gulv med fald, vådrumsmembran, fliser og fuger, montering af sanitet og lamper, loft og maling, silikonefuger og aflevering. Tørretider styrer tempoet: en membran skal fx tørre 8–16 timer, før der kan sættes fliser, og må først belastes med vand efter 7 døgn. Planlægning og eventuel asbestanalyse kommer før."
 category: badevaerelse
+service: badevaerelsesrenovering
 photo: badevaerelse-2
 photoAlt: "Badeværelse med grå fliser, bruseniche med glasvæg, toilet og dobbelt håndvask."
 published: 2026-11-28

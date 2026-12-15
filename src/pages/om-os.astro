@@ -4,6 +4,7 @@ import PageHead from '../components/PageHead.astro';
 import Screw from '../components/Screw.astro';
 import Seal from '../components/Seal.astro';
 import Base from '../layouts/Base.astro';
+import { absolute, breadcrumbs, business } from '../lib/schema';
 import { photo, site, url } from '../lib/site';
 
 const values = [
@@ -20,11 +21,26 @@ const steps = [
   ['Vi udfører arbejdet', 'Som aftalt, og med respekt for dit hjem.'],
   ['Vi gennemgår resultatet sammen', 'Så alt er, som det skal være, før vi kører.'],
 ];
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    business,
+    {
+      '@type': 'AboutPage',
+      name: `Om ${site.name}`,
+      url: absolute('om-os/'),
+      inLanguage: 'da-DK',
+      about: { '@id': business['@id'] },
+    },
+    breadcrumbs([{ path: 'om-os/', name: 'Om os' }]),
+  ],
+};
 ---
 
 <Base
-  title={`Om os – ${site.name}`}
+  title="Om os"
   description={`${site.name} er et tømrerfirma i ${site.city}. Læs, hvad vi står for, og hvordan vi arbejder fra første kontakt til sidste skrue.`}
+  schema={schema}
 >
   <section class="section section-top">
     <div class="wrap about">

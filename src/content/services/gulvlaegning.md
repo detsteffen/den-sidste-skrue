@@ -4,13 +4,14 @@ area: toemrerarbejde
 order: 4
 summary: "Nye trægulve på et underlag, der er rettet op, så gulvet ligger plant og stille."
 heading: "Gulvlægning i Aarhus: nye trægulve"
-description: "Nye trægulve, plankegulve og parket lagt på et underlag, der er rettet op, så gulvet ligger plant og stille. Aarhus og omegn. Få et uforpligtende tilbud."
+description: "Planker, parket eller lamelgulv på et underlag, der er rettet op, så gulvet ligger plant og stille. Gulvlægning i Aarhus og omegn. Få et uforpligtende tilbud."
 lead: "Et trægulv er kun så godt som underlaget. Vi retter undergulvet op og lægger plankegulve, parket og lamelgulve, så gulvet ligger plant og stille."
 photo: gulve
 photoAlt: "Trægulv af stavparket lagt i sildebensmønster."
 includes:
   - "Plankegulve på strøer"
   - "Lamelparket, lagt svømmende eller limet"
+  - "Udskiftning af gamle gulve"
   - "Opretning af undergulvet"
   - "Fugtspærre på betongulve"
   - "Fodlister og overgange mellem rum"
@@ -25,16 +26,23 @@ guides:
   - nyt-traegulv
   - toemrer-timepris
   - renovering-af-aeldre-hus
+updated: 2026-12-15
 ---
 
-## Plankegulv, parket eller laminat?
+## Det, du ikke ser, er det vigtigste
 
-Et massivt plankegulv kan slibes mange gange og lægges på strøer. Et lamelgulv har et slidlag af træ på 2–12 mm, og med et tyndt slidlag kan det kun slibes en eller to gange. Laminat har en plastoverflade og kan ikke slibes. Fordele og ulemper står i [guiden om nyt trægulv](/blog/nyt-traegulv/).
+Når et gulv knirker eller fjedrer, skyldes det som regel noget under brædderne. Undergulvet må højst afvige ca. ±2 mm målt over 2 meter. Mindre ujævnheder kan spartles ud, mens større skævheder kræver nye strøer eller et nyt undergulv. På beton skal fugten også være i orden, ellers skal der en fugtspærre under træet.
 
-## Underlaget
+I mange ældre huse og lejligheder ligger gulvet på træbjælker, som har sat sig med årene. Hvor meget der skal rettes op, kan man først se med sikkerhed, når det gamle gulv er taget op.
 
-Undergulvet må højst afvige ca. ±2 mm målt over 2 meter, ellers knirker og fjedrer gulvet. På beton skal der fugtspærre, hvis betonen er for fugtig, fx 0,20 mm PE-folie med tapede overlæg.
+## Planker, parket eller laminat?
 
-## Gulvvarme
+Et massivt plankegulv kan slibes mange gange og lægges på strøer. Et lamelgulv har et slidlag af træ på 2–12 mm, og er det tyndt, kan gulvet kun slibes en eller to gange. Laminat har en plastoverflade og kan ikke slibes. Vælg efter, hvor hårdt gulvet bliver brugt, og hvor længe du regner med at have det. Fordele og ulemper står i [guiden om nyt trægulv](/blog/nyt-traegulv/).
 
-Med gulvvarme må overfladen på et trægulv normalt højst blive 27 °C, og gulvet skal være beregnet til gulvvarme.
+## En afslutning, der ser rigtig ud
+
+Træ arbejder med årstiderne, så der skal være luft langs væggene. Det er fodlisterne, der dækker den, og derfor hører de med til arbejdet. Det samme gør dørtrin og overgange til de andre rum. Bliver det nye gulv højere end det gamle, skal dørene måske kortes af, og det er bedre at opdage før end efter.
+
+## Gulvvarme og våde rum
+
+Trægulv og gulvvarme går fint sammen, når gulvet er beregnet til det, og overfladen ikke bliver varmere end 27 °C. I entré, bryggers og køkken, hvor der bliver slæbt vand og grus ind, kan klinker være det bedre valg. Se [fliser på gulv og væg](/vi-udfoerer/fliser-paa-gulv-og-vaeg/).

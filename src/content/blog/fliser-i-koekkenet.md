@@ -3,6 +3,7 @@ title: "Fliser i køkkenet: på væggen over bordpladen og på gulvet"
 description: "Fliser i køkkenet: højden mellem bordplade og overskabe, fugen mod bordpladen, stikkontakter, gulvfliser og gulvvarme, alternativer, pris og tid."
 answer: "Fliserne over køkkenbordet dækker typisk hele afstanden på 50–60 cm mellem bordplade og overskabe og afsluttes mod bordpladen med en elastisk silikonefuge, ikke en cementfuge. Du må selv skifte en eksisterende stikkontakt, men en ny eller flyttet kontakt kræver en autoriseret elinstallatør. Bag et gaskomfur skal materialet være ubrændbart. Klinker på gulvet kræver et helt stift underlag og har gavn af gulvvarme. Arbejdslønnen for at klæbe og fuge er 350–600 kr. pr. m² inkl. moms (2026)."
 category: fliser
+service: fliser-i-koekkenet
 photo: koekken
 photoAlt: "Køkken med træfronter og en lys plade med marmormønster mellem bordplade og overskabe."
 published: 2026-11-28

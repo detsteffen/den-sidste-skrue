@@ -3,6 +3,7 @@ title: "Nye vinduer og døre: pris, regler og hvornår det kan betale sig"
 description: "Et nyt vindue koster typisk 3.800–19.000 kr. inkl. montering og moms. Se priser for træ, træ/alu og plast, BR18's energikrav og hvem der skal godkende."
 answer: "Et nyt vindue koster typisk 3.800–9.000 kr. i plast, 3.900–14.000 kr. i træ og 4.100–19.000 kr. i træ/alu inkl. montering og moms, afhængigt af størrelse og glas. Nye vinduer skal opfylde bygningsreglementet BR18 § 258: Et facadevindue skal have et energitilskud (Eref) på mindst 0 kWh/m² pr. år, et ovenlysvindue mindst 10 kWh/m² pr. år. Udskiftning kræver normalt ikke byggetilladelse, men lokalplanen kan stille krav til udseendet."
 category: toemrerarbejde
+service: vinduer-og-doere
 photo: vinduer
 photoAlt: "Hvidt sidehængt vindue med sprosser set indefra, med efterårstræer udenfor."
 published: 2026-11-28
