@@ -83,6 +83,8 @@ in a folder under `leads/`.
   the page for its own kind of job. Do not add near-identical pages per
   district. Texts are written the way Kasper talks to a customer, and only
   promise what the firm can stand behind.
+- **No prices:** the front page and the service pages show no hourly rates or
+  prices for work, and do not link to the price guides (Kasper, 2026-12-16).
 - **Fixed texts:** the slogan, the paragraph "Vi mener, at godt håndværk …"
   on the front page and the two first paragraphs on Om os are Kasper's own.
   Do not change a word or a comma in them.

@@ -15,8 +15,6 @@ includes:
   - "Vindskeder, sternbrædder og udhæng"
   - "Ovenlysvinduer i taget"
 faq:
-  - q: "Hvad koster et nyt tag?"
-    a: "Markedspriserne i 2026 ligger typisk fra ca. 600 kr. pr. m² for bølgeplader til omkring 2.300 kr. for tegl, inkl. montering og moms. Naturskifer koster mere. Nedtagning af det gamle tag, stillads og tagrender kommer ofte oveni."
   - q: "Kræver et nyt tag byggetilladelse?"
     a: "Som regel ikke, når du kun skifter tagbelægningen. Indretter du samtidig tagetagen til beboelse eller bygger kviste, skal du søge. En lokalplan kan desuden bestemme materiale og farve."
   - q: "Giver et nyt tag håndværkerfradrag?"
@@ -24,10 +22,10 @@ faq:
   - q: "Hvad gør jeg, hvis mit tag indeholder asbest?"
     a: "Tagplader af fibercement fra før 1984 indeholder næsten altid asbest. Siden 1. januar 2025 må kun autoriserede virksomheder nedrive asbest, så det gamle tag skal tages ned af en autoriseret virksomhed, før det nye kan lægges."
 guides:
-  - hvad-koster-et-nyt-tag
+  - hvad-skal-et-tilbud-indeholde
   - haandvaerkerfradrag
   - renovering-af-aeldre-hus
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Reparation eller nyt tag?
@@ -42,8 +40,6 @@ Et tag er et stort projekt, og de vigtigste valg skal træffes, før det gamle k
 - **Lokalplanen.** Den kan bestemme materiale, farve og form. Tjek den, før du forelsker dig i en bestemt tagsten.
 - **Ovenlys.** Skal der nye [Velux-vinduer](/vi-udfoerer/vinduer-og-doere/) i, er det nemmest, mens taget er åbent.
 - **Det skjulte.** Rådne spær og lægter ses først, når taget er taget af. Aftal på forhånd, hvordan ekstraarbejde bliver prissat.
-
-Priser og levetider for de forskellige tagtyper finder du i [guiden om priser på nyt tag](/blog/hvad-koster-et-nyt-tag/).
 
 ## Isolering, mens taget er åbent
 

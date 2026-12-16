@@ -16,8 +16,6 @@ includes:
   - "Fliser og klinker på gulv og væg"
   - "Fuger og silikonefuger"
 faq:
-  - q: "Hvad koster et nyt badeværelse?"
-    a: "En totalrenovering koster typisk 30.000–40.000 kr. pr. m² inkl. moms i 2026, når nedrivning, membran, VVS, el, fliser og sanitet er med. Et badeværelse på cirka 6 m² lander oftest på 150.000–250.000 kr."
   - q: "Hvor lang tid tager det?"
     a: "Typisk omkring 6 uger fra nedrivning, til du kan bruge rummet igen. Tørretider styrer tempoet: en membran skal fx tørre, før der kan sættes fliser."
   - q: "Hvem laver VVS og el?"
@@ -27,10 +25,10 @@ faq:
   - q: "Giver et nyt badeværelse håndværkerfradrag?"
     a: "Nej. Fradraget for grøn istandsættelse dækker fx vinduer, yderdøre og isolering, men ikke et nyt badeværelse."
 guides:
-  - hvad-koster-et-nyt-badevaerelse
+  - hvem-goer-hvad-i-badevaerelset
   - badevaerelsesrenovering-trin-for-trin
   - regler-for-vaadrum
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Mange fag i den rigtige rækkefølge

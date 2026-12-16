@@ -14,8 +14,6 @@ includes:
   - "Afretning af gulvet før lægning"
   - "Fjernelse af det gamle gulv"
 faq:
-  - q: "Hvad koster et klinkegulv?"
-    a: "Arbejdslønnen for at lægge klinker er typisk 320–960 kr. pr. m² inkl. moms, i gennemsnit ca. 650 kr. (2026). Alt inklusive koster et køkken- eller entrégulv typisk 600–1.400 kr. pr. m²."
   - q: "Hvor lang tid tager det?"
     a: "En fagmand klæber typisk 8–15 m² fliser om dagen, og fugningen tager en dag mere. Skal gulvet rettes af først, kommer det oveni."
   - q: "Kan nye fliser lægges oven på de gamle?"
@@ -23,15 +21,15 @@ faq:
   - q: "Kan man lægge klinker på et trægulv?"
     a: "Ikke direkte. Klinker kræver et helt stift underlag, og et gulv på strøer giver sig, så fuger revner og fliser knækker. Gulvet skal bygges stift op først."
 guides:
-  - pris-paa-flisearbejde
+  - fliser-i-koekkenet
   - cementfuge-eller-epoxyfuge
   - nye-fliser-oven-paa-gamle
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Et godt flisegulv begynder før den første flise
 
-Underlaget skal være stift og plant, ellers revner fuger og fliser. Jo større fliserne er, jo mere plant skal gulvet være: ved fliser med en side over 30 cm må det højst afvige 2 mm over 2 meter. Derfor skal gulvet ofte rettes af først, og det koster typisk 80–320 kr. pr. m². Hvad resten koster, står i [guiden om priser på flisearbejde](/blog/pris-paa-flisearbejde/).
+Underlaget skal være stift og plant, ellers revner fuger og fliser. Jo større fliserne er, jo mere plant skal gulvet være: ved fliser med en side over 30 cm må det højst afvige 2 mm over 2 meter. Derfor skal gulvet ofte rettes af først.
 
 ## Opdeling og snit
 

@@ -16,17 +16,15 @@ includes:
   - "Fugtspærre på betongulve"
   - "Fodlister og overgange mellem rum"
 faq:
-  - q: "Hvad koster et nyt trægulv?"
-    a: "Lagt inkl. materialer koster laminat typisk 300–700 kr. pr. m², lamelparket 600–1.100 kr. og massivt træ 1.100–2.000 kr. inkl. moms (2026)."
   - q: "Kan man lægge trægulv på gulvvarme?"
     a: "Ja, men overfladen på et trægulv må normalt højst blive 27 °C, og gulvet skal være beregnet til gulvvarme."
   - q: "Hvor lang tid tager det?"
     a: "En gulvlægger lægger typisk 5–10 m² parket eller laminat om dagen. Skal undergulvet rettes op først, tager det længere."
 guides:
   - nyt-traegulv
-  - toemrer-timepris
+  - saadan-vaelger-du-en-toemrer
   - renovering-af-aeldre-hus
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Det, du ikke ser, er det vigtigste

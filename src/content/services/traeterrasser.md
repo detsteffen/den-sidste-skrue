@@ -14,17 +14,15 @@ includes:
   - "Underkonstruktion med fundament og strøer"
   - "Trapper, rækværk og afslutninger"
 faq:
-  - q: "Hvad koster en træterrasse?"
-    a: "En færdig terrasse i terrænhøjde koster typisk 800–1.300 kr. pr. m² i trykimprægneret fyr og 1.500–3.000 kr. i hårdttræ som ipé og cumaru, inkl. montering (2026). Hævet konstruktion, trapper og rækværk kommer oveni."
   - q: "Kræver en terrasse byggetilladelse?"
     a: "En terrasse i terrænhøjde gør ikke. Er den hævet mere end 30 cm over terræn, skal den som udgangspunkt holde 2,5 m til skel, og en overdækket terrasse tæller med i de 50 m² carport, skur og lignende, du må bygge uden tilladelse."
   - q: "Hvor tit skal terrassen behandles?"
     a: "Alle terrassebrædder bør behandles mindst hvert tredje år, også trykimprægneret træ og hårdttræ."
 guides:
-  - hvad-koster-en-traeterrasse
+  - hvad-skal-et-tilbud-indeholde
   - hvilket-trae-til-terrasse
   - kraever-det-byggetilladelse
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Opbygningen

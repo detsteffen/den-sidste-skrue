@@ -15,8 +15,6 @@ includes:
   - "Tilpasning om stikkontakter, emhætte og vinduer"
   - "Silikonefuge mod bordpladen"
 faq:
-  - q: "Hvad koster det at få sat fliser op i køkkenet?"
-    a: "Arbejdslønnen for at klæbe og fuge fliser i et køkken er typisk 350–600 kr. pr. m² inkl. moms (2026). Fliserne og forarbejde som spartling og primer kommer oveni. På små flader med mange udskæringer er prisen pr. m² højere."
   - q: "Kan nye fliser sættes oven på de gamle?"
     a: "I et tørt rum som et køkken kan det lade sig gøre, hvis de gamle fliser sidder helt fast, underlaget er plant, og fliserne bliver rengjort og primet først."
   - q: "Hvilken fuge er bedst i et køkken?"
@@ -25,9 +23,9 @@ faq:
     a: "Skabe og bordplade skal være monteret, før der måles op til fliser på væggen, så udskæringer og afslutninger passer til det, der faktisk er bygget."
 guides:
   - fliser-i-koekkenet
-  - pris-paa-flisearbejde
+  - cementfuge-eller-epoxyfuge
   - nye-fliser-oven-paa-gamle
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Væggen over køkkenbordet

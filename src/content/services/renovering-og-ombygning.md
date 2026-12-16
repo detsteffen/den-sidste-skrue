@@ -19,15 +19,13 @@ faq:
     a: "Ja, men kun efter en ingeniørs beregning, så den nye konstruktion kan bære det, væggen bar før. I en etagebolig kræver det også byggetilladelse."
   - q: "Kræver en ombygning byggetilladelse?"
     a: "Normalt ikke i et parcelhus, så længe etagearealet ikke vokser (BR18 § 5). Bygger du til, eller tages en tagetage i brug til beboelse, skal du søge om byggetilladelse."
-  - q: "Hvad koster en byggesag i Aarhus?"
-    a: "Aarhus Kommune tager betaling efter tidsforbrug. I 2026 er prisen 1.065 kr. i timen."
   - q: "Hvor meget skal jeg sætte af til uforudsete udgifter?"
     a: "Bolius anbefaler en reserve på 10–20 % af budgettet, når et ældre hus skal renoveres. Man ved sjældent, hvad der gemmer sig bag gamle vægge og gulve, før de er åbnet."
 guides:
   - renovering-af-aeldre-hus
   - kraever-det-byggetilladelse
   - hvad-skal-et-tilbud-indeholde
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## Rækkefølgen er halvdelen af arbejdet

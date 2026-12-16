@@ -7,7 +7,7 @@ import { allServices } from '../lib/services';
 // Pages that are not built from a content file, with the day each last
 // changed. Google ignores lastmod on a site where the dates are not true.
 const PAGES: Record<string, string> = {
-  '': '2026-12-15',
+  '': '2026-12-16',
   'vi-udfoerer/': '2026-12-15',
   'om-os/': '2026-12-15',
   'blog/ordbog/': '2026-11-28',

@@ -112,11 +112,7 @@ const schema = {
           <Content />
         </div>
 
-        <Faq faq={data.faq}>
-          {data.faq.some(({ a }) => a.includes(' kr.')) && (
-            <p class="faq-note">Priserne er markedsestimater fra vores guides og ikke et tilbud.</p>
-          )}
-        </Faq>
+        <Faq faq={data.faq} />
 
         <aside class="article-cta">
           <h2>Har du en opgave til os?</h2>

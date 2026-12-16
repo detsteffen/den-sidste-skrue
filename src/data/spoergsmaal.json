@@ -22,7 +22,6 @@
   },
   {
     "q": "Hvad koster en tømrer?",
-    "a": "Det afhænger af opgaven, så den rigtige pris får du i et tilbud. Vil du have en fornemmelse af niveauet først, har vi samlet typiske markedspriser på de mest almindelige opgaver.",
-    "link": { "path": "blog/priser/", "label": "Se prisoversigten" }
+    "a": "Det afhænger af opgaven, så den rigtige pris får du i et uforpligtende tilbud."
   }
 ]
