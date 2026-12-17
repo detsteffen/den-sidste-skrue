@@ -7,9 +7,9 @@ export type Post = CollectionEntry<'blog'>;
 
 /** The guides shown first on the blog's front page, in this order. */
 export const FEATURED = [
-  'hvad-koster-et-nyt-badevaerelse',
+  'badevaerelsesrenovering-trin-for-trin',
   'tilbud-eller-overslag',
-  'toemrer-timepris',
+  'saadan-vaelger-du-en-toemrer',
 ];
 
 /** Returns every post, most recently updated first, then by title. */

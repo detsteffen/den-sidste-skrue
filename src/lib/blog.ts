@@ -19,19 +19,19 @@ export const CATEGORIES: Record<CategoryId, Category> = {
   badevaerelse: {
     name: 'Badeværelse',
     title: 'Guides om badeværelser',
-    lead: 'Priser, regler for vådrum og hvordan en renovering forløber, fra det gamle bliver revet ud til den sidste fuge.',
+    lead: 'Regler for vådrum, indretning og hvordan en renovering forløber, fra det gamle bliver revet ud til den sidste fuge.',
     cta: 'Skal dit badeværelse laves om?',
   },
   fliser: {
     name: 'Fliser',
     title: 'Guides om fliser',
-    lead: 'Hvad flisearbejde koster, hvilke fliser og fuger du skal vælge, og hvad der skal til for at resultatet holder.',
+    lead: 'Hvilke fliser og fuger du skal vælge, og hvad der skal til for at resultatet holder.',
     cta: 'Skal du have lagt fliser?',
   },
   toemrerarbejde: {
     name: 'Tømrerarbejde',
     title: 'Guides om tømrerarbejde',
-    lead: 'Tag, vinduer, gulve, terrasser og ældre huse: priser, materialer og det, du skal vide, før du går i gang.',
+    lead: 'Tag, vinduer, gulve, terrasser og ældre huse: materialer, regler og det, du skal vide, før du går i gang.',
     cta: 'Har du en opgave til en tømrer?',
   },
   'foer-du-gaar-i-gang': {

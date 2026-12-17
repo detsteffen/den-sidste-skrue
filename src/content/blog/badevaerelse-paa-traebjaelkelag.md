@@ -7,7 +7,7 @@ service: badevaerelsesrenovering
 photo: gulve
 photoAlt: "Gammelt trægulv lagt i sildebensmønster, set tæt på."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Fugtindholdet i eksisterende træ skal under 13 %, før vådrummet bygges."
   - "Krydsfiner må kun bruges som underlag for fliser i belastningsklasse L."
@@ -41,7 +41,7 @@ related:
   - regler-for-vaadrum
   - renovering-af-aeldre-hus
   - kraever-det-byggetilladelse
-  - hvad-koster-et-nyt-badevaerelse
+  - badevaerelsesrenovering-trin-for-trin
 ---
 
 I mange ældre huse og lejligheder ligger gulvet på et træbjælkelag. Et træbjælkelag er etageadskillelsen bygget af træbjælker med gulvbrædder ovenpå og loft nedenunder. Det er en god konstruktion til stuer og soveværelser, men et badeværelse stiller andre krav.
@@ -129,7 +129,7 @@ Det, der typisk trækker op, er:
 5. Afløb under bjælkelaget med nedhængt loft.
 6. Byggetilladelse i en etagebolig, hvis lasten øges med mere end 5 %.
 
-Bed om, at bjælkelaget prissættes som en særskilt post i tilbuddet, og aftal, hvordan uforudsete skader håndteres. Se [Hvad koster det at renovere et badeværelse?](/blog/hvad-koster-et-nyt-badevaerelse/) for den samlede pris.
+Bed om, at bjælkelaget prissættes som en særskilt post i tilbuddet, og aftal, hvordan uforudsete skader håndteres.
 
 ## Hvad skal andels- og ejerforeningen sige ja til?
 

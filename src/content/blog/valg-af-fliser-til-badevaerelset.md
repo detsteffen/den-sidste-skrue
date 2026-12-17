@@ -1,20 +1,19 @@
 ---
 title: "Fliser til badeværelset: sådan vælger du de rigtige"
-description: "Porcelæn, keramik eller natursten? Sådan vælger du fliser til badeværelset: skridsikkerhed (R10, klasse B), format, underlag, overflade og pris pr. m²."
-answer: "Til badeværelsesgulvet er porcelænsfliser det sikre valg: de suger højst 0,5 % vand og tåler både vand og afkalkning. Vælg en mat eller let ru overflade. Der er ingen faste danske regler for skridsikkerhed i private badeværelser, men R10 på gulvet og en flise testet barfodet i klasse B i brusenichen er et fornuftigt udgangspunkt. Store fliser kræver et plant underlag med højst 2 mm afvigelse på 2 m. Almindelige fliser koster ca. 90–450 kr./m² inkl. moms."
+description: "Porcelæn, keramik eller natursten? Sådan vælger du fliser til badeværelset: skridsikkerhed (R10, klasse B), format, underlag og overflade."
+answer: "Til badeværelsesgulvet er porcelænsfliser det sikre valg: de suger højst 0,5 % vand og tåler både vand og afkalkning. Vælg en mat eller let ru overflade. Der er ingen faste danske regler for skridsikkerhed i private badeværelser, men R10 på gulvet og en flise testet barfodet i klasse B i brusenichen er et fornuftigt udgangspunkt. Store fliser kræver et plant underlag med højst 2 mm afvigelse på 2 m."
 category: fliser
 service: badevaerelsesrenovering
 photo: badevaerelse
 photoAlt: "Lyst badeværelse med fritstående badekar, grå gulvfliser og hvid håndvask."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Porcelænsfliser (gruppe BIa i EN 14411) suger højst 0,5 % vand."
   - "R-klasserne går fra R9 til R13; barfodsklasserne hedder A, B og C."
   - "Barfodsklasse B svarer til en hældning på over 18° og bruges i brusere i fx svømmehaller."
   - "Store fliser (en side over 30 cm) kræver et gulv med højst 2 mm afvigelse på 2 m."
   - "Rektangulære storformatfliser bør højst forskydes 1/3 flise for at undgå fugespring."
-  - "Hyldepriser november 2026: ca. 90–450 kr./m² for almindelige fliser, op til ca. 650 kr./m² for specialfliser."
 faq:
   - q: "Hvad betyder R10 på en flisepakke?"
     a: "R10 betyder, at flisen er testet på en skrå rampe med olie og sko og først blev glat ved en hældning mellem 10° og 19°. Det er den næstlaveste af fem klasser fra R9 til R13."
@@ -35,18 +34,16 @@ sources:
     url: "https://mira.eu.com/images/Files/Brochurer-DK/Brochure-Storformat-DK.pdf"
   - title: "BAUHAUS: Den store guide til fliser"
     url: "https://www.bauhaus.dk/den-store-guide-til-fliser"
-  - title: "10-4: Fliser og klinker (sortiment og priser)"
-    url: "https://www.10-4.dk/varer/gulve/fliser-og-klinker"
 related:
   - cementfuge-eller-epoxyfuge
-  - pris-paa-flisearbejde
+  - nye-fliser-oven-paa-gamle
   - regler-for-vaadrum
   - lille-badevaerelse
 ---
 
 Fliserne er det, du ser hver dag i badeværelset, men de skal også kunne tåle vand, kalk og rengøring i mange år og være til at gå på med våde fødder. Et godt valg handler derfor om mere end farve.
 
-Her gennemgår vi materialerne, skridsikkerheden, formaterne og priserne, så du ved, hvad du skal kigge efter på pakken.
+Her gennemgår vi materialerne, skridsikkerheden og formaterne, så du ved, hvad du skal kigge efter på pakken.
 
 ## Porcelæn, keramik eller natursten – hvad er forskellen?
 
@@ -110,20 +107,6 @@ Det betyder, at store fliser ofte kræver mere forarbejde, fx et nyt spartellag,
 En mat eller let ru overflade er det bedste valg på gulvet, mens blanke fliser fungerer fint på væggene. Glaserede fliser er vandtætte på overfladen og lette at holde rene, men en blank glasur er glat, når den er våd. Uglaserede fliser er matte, meget slidstærke og beholder farven, selv når overfladen slides.
 
 Farven er en smagssag, men tænk på vedligeholdet. Kalkpletter og vandstænk ses tydeligere på mørke, blanke flader end på lyse, matte. Fuger i samme farve som fliserne giver et roligt udtryk, mens kontrastfuger fremhæver mønstret og formatet. Valget af fugetype er gennemgået i [Cementfuge eller epoxyfuge](/blog/cementfuge-eller-epoxyfuge/).
-
-## Hvad koster fliser til badeværelset pr. m²?
-
-Almindelige gulv- og vægfliser koster typisk ca. 90–450 kr./m² inkl. moms hos byggemarkeder og flisehandlere. Små, glaserede specialfliser kan koste op mod 650 kr./m². Priserne nedenfor er eksempler fra to forhandlere i november 2026, ikke et markedsgennemsnit, og de dækker kun selve fliserne.
-
-| Type | Eksempler på pris inkl. moms | Forhandler |
-|---|---|---|
-| Enkel vægflise, 33,3 × 66,6 cm | ca. 94 kr./m² | BAUHAUS |
-| Gulv-/vægflise, 30 × 60 cm | ca. 150–420 kr./m² | BAUHAUS, 10-4 |
-| Gulv-/vægflise, 60 × 60 cm | ca. 400–450 kr./m² | 10-4 |
-| Små fliser, 10 × 10 cm | ca. 250–330 kr./m² | BAUHAUS |
-| Små glaserede specialfliser, 12,5 × 12,5 cm | ca. 650 kr./m² | 10-4 |
-
-Natursten som marmor ligger i den dyre ende og varierer meget. Til flisernes pris kommer fliseklæb, membran, fugemasse og arbejdsløn. Se [Hvad koster flisearbejde pr. m²?](/blog/pris-paa-flisearbejde/) for prisen på selve arbejdet.
 
 ## Hvad skal du tjekke på pakken, før du køber?
 

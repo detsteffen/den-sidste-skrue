@@ -7,7 +7,7 @@ service: badevaerelsesrenovering
 photo: renovering
 photoAlt: "Byggeri under opførelse med stablet konstruktionstræ og stillads."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Af badeværelsets fag kræver kun el, VVS og kloak autorisation. Tømrer-, murer-, flise- og malerarbejde gør ikke."
   - "Autorisationen tildeles virksomheden og kan tjekkes i Sikkerhedsstyrelsens autorisationsregister."
@@ -42,7 +42,7 @@ related:
   - badevaerelsesrenovering-trin-for-trin
   - regler-for-vaadrum
   - saadan-vaelger-du-en-toemrer
-  - hvad-koster-et-nyt-badevaerelse
+  - badevaerelse-paa-traebjaelkelag
 ---
 
 I et badeværelse arbejder mange fag på meget lidt plads. Nogle af dem må kun udføres af virksomheder med autorisation, andre må alle lave, også dig selv. Det er godt at kende forskel, både når du indhenter tilbud, og når du overvejer at gøre noget af arbejdet selv.

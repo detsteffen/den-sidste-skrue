@@ -6,7 +6,7 @@ category: foer-du-gaar-i-gang
 photo: opmaerkning
 photoAlt: "Håndværker der tager mål og sætter streg på et stykke træ."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "CVR-registret er offentligt og viser bl.a. navn, adresse, startdato, eventuel ophørsdato, branche og ejere (Erhvervsstyrelsen)."
   - "En virksomhed med en omsætning over 50.000 kr. skal være momsregistreret (Skattestyrelsen)."
@@ -135,7 +135,7 @@ Et lavt tilbud er ikke i sig selv et rødt flag, men spørg hvorfor, hvis ét ti
 5. Ring til to referencer med opgaver, der ligner din.
 6. Bed om dokumentation for ansvarsforsikring.
 7. Spørg om medlemskab af DI Byggeri og om Byg Garanti.
-8. Få et skriftligt tilbud med pris inkl. moms, tidsplan og betalingsplan. Hvad en tømrer typisk koster, står i guiden om [tømrerens timepris](/blog/toemrer-timepris/).
+8. Få et skriftligt tilbud med pris inkl. moms, tidsplan og betalingsplan.
 9. Aftal AB-Forbruger; se [AB-Forbruger forklaret](/blog/ab-forbruger/).
 10. Betal efter udført arbejde og altid digitalt.
 11. Mærk efter, om tømreren svarer klart og konkret, når du spørger. Det er et godt tegn på, hvordan samarbejdet bliver.

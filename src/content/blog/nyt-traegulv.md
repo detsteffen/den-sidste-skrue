@@ -1,13 +1,13 @@
 ---
 title: "Nyt trægulv: plankegulv, parket eller lamelgulv?"
-description: "Plankegulv, parket, lamelgulv eller laminat? Se forskellene, lægning på beton og strøer, fugtspærre, gulvvarme, pris pr. m² i 2026 og tidsforbrug."
-answer: "Et massivt plankegulv kan slibes mange gange og fastgøres på strøer. Lamelgulv har et slidlag af træ på 2–12 mm og kan lægges svømmende, limes eller sømmes. Laminat har en plastoverflade og kan ikke slibes. Lagt inkl. materialer koster laminat 300–700 kr. pr. m², lamelparket 600–1.100 kr. og massivt træ 1.100–2.000 kr. inkl. moms (2026). På beton skal der fugtspærre, fx 0,20 mm PE-folie, hvis betonen er for fugtig, og med gulvvarme må overfladen normalt højst blive 27 °C."
+description: "Plankegulv, parket, lamelgulv eller laminat? Se forskellene, lægning på beton og strøer, fugtspærre, gulvvarme, slibning og tidsforbrug."
+answer: "Et massivt plankegulv kan slibes mange gange og fastgøres på strøer. Lamelgulv har et slidlag af træ på 2–12 mm og kan lægges svømmende, limes eller sømmes. Laminat har en plastoverflade og kan ikke slibes. På beton skal der fugtspærre, fx 0,20 mm PE-folie, hvis betonen er for fugtig, og med gulvvarme må overfladen normalt højst blive 27 °C."
 category: toemrerarbejde
 service: gulvlaegning
 photo: gulve
 photoAlt: "Trægulv af stavparket lagt i sildebensmønster."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Lamelgulve har et slidlag på 2–12 mm, og ved 2–4 mm kan det typisk kun slibes en eller to gange."
   - "Massive gulvbrædder skal være mindst 20 mm tykke for at være selvbærende mellem strøer."
@@ -22,10 +22,8 @@ faq:
     a: "Træ krymper, når luften er tør, og mest med gulvvarme, fordi gulvet bliver varmere og tørrer mere ud. Større fuger i fyringssæsonen er normalt. Hold gerne luftfugtigheden inde mellem 30 og 60 %."
   - q: "Hvor stort et rum kan et svømmende gulv dække?"
     a: "Et svømmende gulv uden samlinger kan dække op til ca. 8 × 12 meter. I større rum skal der dilatationsfuger, som går gennem hele gulvbelægningen."
-  - q: "Hvad koster nye fodlister?"
-    a: "Nye fodlister koster ca. 70–160 kr. pr. løbende meter inkl. montering (2026). De er ofte ikke med i m²-prisen for gulvet, så spørg efter dem i tilbuddet."
-  - q: "Hvad koster det at få slebet et trægulv?"
-    a: "Afslibning af et trægulv koster typisk 90–220 kr. pr. m² inkl. moms, i gennemsnit ca. 175 kr. (2026). Lak, olie eller sæbe kommer typisk oveni."
+  - q: "Er nye fodlister med i prisen på gulvet?"
+    a: "Ofte ikke. Spørg efter dem i tilbuddet, så du ved, om de er med."
 sources:
   - title: "Bolius – Trægulve: fordele og ulemper ved trægulve"
     url: "https://www.bolius.dk/traegulves-fordele-og-ulemper-17310"
@@ -35,12 +33,10 @@ sources:
     url: "https://www.danskindustri.dk/medlemsforeninger/gulvbranchen/gulvfakta/tekniske-egenskaber/gulvvarme/"
   - title: "Gulvfakta (Gulvbranchen, Dansk Industri) – Fugtspærring"
     url: "https://www.danskindustri.dk/medlemsforeninger/gulvbranchen/gulvfakta/tilbehor-og-materialer/fugtsparring/"
-  - title: "Gulvlægger.dk – Gulvlægning pris 2026: pris pr. m² for nyt gulv"
+  - title: "Gulvlægger.dk – Gulvlægning"
     url: "https://gulvlaegger.dk/gulvlaegning-pris/"
-  - title: "haandvaerkpriser.dk – Gulvlægger priser 2026"
-    url: "https://haandvaerkpriser.dk/gulv/"
 related:
-  - toemrer-timepris
+  - fliser-i-koekkenet
   - renovering-af-aeldre-hus
   - hvad-skal-et-tilbud-indeholde
 ---
@@ -100,8 +96,8 @@ Undergulvet skal rettes op, før trægulvet lægges. Bolius angiver en tolerance
 
 Der er to måder at rette op på:
 
-- **Afretning:** Mindre ujævnheder i beton eller plader udjævnes med spartelmasse. Let afretning op til ca. 5 mm koster ca. 150–300 kr. pr. m² ([Gulvlægger.dk](https://gulvlaegger.dk/gulvlaegning-pris/), november 2026). Haandvaerkpriser.dk angiver gulvafretning til 80–320 kr. pr. m² inkl. moms.
-- **Nye strøer eller nyt undergulv:** Ved større skævheder bygges gulvet op igen på strøer, som rettes op i vater, eller på et nyt pladeundergulv af fx krydsfiner, spånplader eller OSB. Gulvlægger.dk skriver, at større afretning og nyt undergulv vurderes på stedet og ikke er med i deres vejledende priser.
+- **Afretning:** Mindre ujævnheder i beton eller plader udjævnes med spartelmasse.
+- **Nye strøer eller nyt undergulv:** Ved større skævheder bygges gulvet op igen på strøer, som rettes op i vater, eller på et nyt pladeundergulv af fx krydsfiner, spånplader eller OSB. Hvor meget der skal til, vurderes på stedet.
 
 Er huset ældre, giver det mening at se gulvet i sammenhæng med resten af renoveringen. Det kan du læse mere om i guiden [renovering af et ældre hus](/blog/renovering-af-aeldre-hus/).
 
@@ -118,32 +114,18 @@ Gulvfakta anbefaler:
 
 Bolius anbefaler at holde den relative luftfugtighed inde mellem 30 og 60 %. Vil du have gulvvarme i et køkken, kan fliser være et alternativ – se guiden om [fliser i køkkenet](/blog/fliser-i-koekkenet/).
 
-## Hvad koster et nyt trægulv pr. m² i 2026?
+## Hvad bestemmer prisen på et nyt trægulv?
 
-Lagt og inkl. materialer og moms koster et nyt gulv typisk 300–700 kr. pr. m² for laminat, 600–1.100 kr. for lamelparket og 1.100–2.000 kr. for massivt træ. Tallene er fra [Gulvlægger.dk](https://gulvlaegger.dk/gulvlaegning-pris/) (november 2026), som bygger på ca. 55 tilbud og betalte priser fra 2022–2026 plus forhandlerpriser.
+Gulvtypen betyder mest: Laminat er billigst, lamelparket ligger i midten, og massivt træ er dyrest. Sildebensmønster tager længere tid at lægge end lige brædder. Dertil kommer forarbejde og afslutning, som ofte ikke er med i prisen for selve gulvet:
 
-| Gulv, lagt inkl. materialer | Pris pr. m² inkl. moms |
-|---|---|
-| Laminat og klikgulv | 300–700 kr. |
-| Lamelparket | 600–1.100 kr. |
-| Massivt træ og planker | 1.100–2.000 kr. |
-| Sildebensparket, fuldlimet | 1.300–2.500 kr. |
-| Sildeben med nye strøer eller nyt undergulv | 2.500–4.000 kr. |
-
-Oveni kommer forarbejde og afslutning:
-
-- Fjernelse og bortskaffelse af gammelt gulv: ca. 150–300 kr. pr. m².
-- Let afretning op til ca. 5 mm: ca. 150–300 kr. pr. m².
-- Nye fodlister: ca. 70–160 kr. pr. løbende meter inkl. montering.
-- Mange gulvlæggere har en minimumspris på ca. 2.500–4.500 kr. pr. opgave.
-
-[Haandvaerkpriser.dk](https://haandvaerkpriser.dk/gulv/) (september 2026) angiver lægning af trægulv til 400–900 kr. pr. m² og parket til 400–960 kr. pr. m² inkl. moms, men siden siger ikke tydeligt, om materialer er med. En gulvlægger koster 400–650 kr. i timen inkl. moms ifølge Gulvlægger.dk, men de fleste giver en fast pris pr. m² eller for hele opgaven. Hvad en tømrer koster i timen, står i guiden [hvad koster en tømrer i timen?](/blog/toemrer-timepris/)
-
-Et eksempel: en stue på 25 m² med lamelparket koster 15.000–27.500 kr. lagt (25 × 600–1.100 kr.), før fjernelse af det gamle gulv, afretning og fodlister.
+- Fjernelse og bortskaffelse af det gamle gulv.
+- Afretning, nye strøer eller nyt undergulv.
+- Fugtspærre på beton.
+- Nye fodlister.
 
 ## Hvor lang tid tager det at lægge et nyt trægulv?
 
-En gulvlægger lægger typisk 5–10 m² parket eller laminat om dagen. Et rum på 20 m² tager ca. en dag med laminat eller klikgulv og 2–3 dage med parket (Gulvlægger.dk).
+En gulvlægger lægger typisk 5–10 m² parket eller laminat om dagen. Et rum på 20 m² tager ca. en dag med laminat eller klikgulv og 2–3 dage med parket ([Gulvlægger.dk](https://gulvlaegger.dk/gulvlaegning-pris/)).
 
 Hertil kommer:
 
@@ -163,6 +145,6 @@ Et trægulvs levetid afhænger mest af, hvor mange gange det kan slibes. Massive
 | Lamelgulv med slidlag under 2 mm | Kan ikke slibes |
 | Laminat | Kan ikke slibes eller overfladebehandles, skal udskiftes, når det er slidt |
 
-Afslibning koster typisk 90–220 kr. pr. m² inkl. moms, i gennemsnit ca. 175 kr. (haandvaerkpriser.dk, 2026). Et massivt gulv kan altså fornyes flere gange for en brøkdel af prisen på et nyt gulv, mens et lamelgulv med tyndt slidlag skal udskiftes tidligere.
+Et massivt gulv kan altså fornyes flere gange for en brøkdel af prisen på et nyt gulv, mens et lamelgulv med tyndt slidlag skal udskiftes tidligere.
 
 Når du indhenter tilbud, så bed om, at gulvtype, slidlagets tykkelse, fugtspærre, afretning og fodlister står som separate punkter. Hvad et tilbud i øvrigt skal indeholde, står i [hvad skal et tilbud fra en håndværker indeholde?](/blog/hvad-skal-et-tilbud-indeholde/) Ord som strøer, slidlag og dilatationsfuge finder du også i [ordbogen](/blog/ordbog/), og vil du have en pris på dit eget gulv, kan du [bede om et tilbud her](/#pris).

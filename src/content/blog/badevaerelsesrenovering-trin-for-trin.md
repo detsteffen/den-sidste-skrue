@@ -7,7 +7,7 @@ service: badevaerelsesrenovering
 photo: badevaerelse-2
 photoAlt: "Badeværelse med grå fliser, bruseniche med glasvæg, toilet og dobbelt håndvask."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "En badeværelsesrenovering tager typisk omkring 6 uger."
   - "Fliseklæb fra før 1980 kan indeholde asbest og skal analyseres før nedrivning."
@@ -40,7 +40,7 @@ sources:
   - title: "Bauhaus: Støbning af betongulv – det skal du vide"
     url: "https://www.bauhaus.dk/alt-du-skal-vide-inden-du-stober-dit-nye-gulv"
 related:
-  - hvad-koster-et-nyt-badevaerelse
+  - hvad-skal-et-tilbud-indeholde
   - hvem-goer-hvad-i-badevaerelset
   - regler-for-vaadrum
   - ab-forbruger
@@ -61,7 +61,7 @@ Et lille badeværelse, hvor toilet og afløb bliver, hvor de er, kan gå hurtige
 Inden første flise bliver slået af, bør disse fem ting være på plads. De vigtigste er, hvad det nye badeværelse skal indeholde, hvad det må koste, og om der er asbest i det gamle.
 
 1. **Indretning og valg.** Bestem placering af bruser, toilet og håndvask, og vælg fliser, sanitet og armaturer. Håndværkerne skal kende dem, før rør og vægge laves.
-2. **Tilbud og budget.** Indhent skriftlige tilbud, og læg 15–25 % oveni til uforudsete udgifter, som Bolius anbefaler. Se priserne i guiden [hvad koster et nyt badeværelse](/blog/hvad-koster-et-nyt-badevaerelse/).
+2. **Tilbud og budget.** Indhent skriftlige tilbud, og læg 15–25 % oveni til uforudsete udgifter, som Bolius anbefaler.
 3. **Asbestanalyse.** Fliser sat op før 1980 kan sidde i fliseklæb med asbest, og det kan ikke ses med det blotte øje. Få en prøve analyseret, før nedrivningen starter.
 4. **Tilladelser.** I et enfamiliehus kræver et badeværelse inden for det eksisterende boligareal hverken byggetilladelse eller anmeldelse. Øger du boligarealet, fx i en tilbygning eller på en uudnyttet 1. sal, skal du have byggetilladelse. I en etageejendom skal du have tilladelse fra ejer eller forening og som regel fra kommunen. Læs mere i guiden [kræver det byggetilladelse](/blog/kraever-det-byggetilladelse/).
 5. **Plan for toilet og bad.** Aftal, hvordan du klarer dig i ugerne uden badeværelse, fx hos familie, med et lejet toilet eller ved at få det gamle toilet sat på plads om aftenen.

@@ -45,6 +45,17 @@ _SITE_URL = 'https://densidsteskrue.dk'
 _MAX_MAIL_FILE_BYTES = 20 * 1024 * 1024
 # Resend refuses the whole mail if the reply address is malformed.
 _EMAIL = re.compile(r'[^\s@]+@[^\s@]+\.[^\s@]+')
+# The price guides were removed on 2026-12-17; their readers go to the page
+# about the same kind of job.
+_MOVED = {
+    '/blog/priser': '/',
+    '/blog/toemrer-timepris': '/',
+    '/blog/pris-paa-flisearbejde': '/vi-udfoerer/fliser-paa-gulv-og-vaeg/',
+    '/blog/hvad-koster-en-traeterrasse': '/vi-udfoerer/traeterrasser/',
+    '/blog/hvad-koster-et-nyt-badevaerelse':
+        '/vi-udfoerer/badevaerelsesrenovering/',
+    '/blog/hvad-koster-et-nyt-tag': '/vi-udfoerer/tag-og-tagrenovering/',
+}
 # The stored file gets its extension from the declared type, never from
 # the name the browser sent.
 _EXTENSIONS = {
@@ -234,6 +245,17 @@ class _Handler(http.server.SimpleHTTPRequestHandler):
         page, extension = os.path.splitext(self.path)
         if extension == '.md':
             self.send_header('Link', f'<{_SITE_URL}{page}/>; rel="canonical"')
+
+    def send_head(self):
+        """Redirects the removed guides and their Markdown copies."""
+        page = self.path.partition('?')[0].removesuffix('.md').rstrip('/')
+        if page not in _MOVED:
+            return super().send_head()
+        self.send_response(http.HTTPStatus.MOVED_PERMANENTLY)
+        self.send_header('Location', _MOVED[page])
+        self.send_header('Content-Length', '0')
+        self.end_headers()
+        return None
 
     def send_error(self, code, message=None, explain=None):
         """Answers a missing page with the site's own 404 page."""

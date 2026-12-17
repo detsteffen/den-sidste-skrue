@@ -34,9 +34,8 @@ export const GET: APIRoute = async () => {
         `- Område: ${site.city} og omegn, blandt andet ${site.districts.join(', ')}.`,
         '- Kunder: boligejere og virksomheder, mindre forbedringer og større renoveringer.',
         `- Kontakt: telefon ${site.phone}, e-mail ${site.email}. Tilbud er uforpligtende og kan bestilles med billeder på ${absolute('#pris')}`,
-        '- Priserne i guiderne er markedspriser med kilde og ikke firmaets egne priser.',
       ].join('\n'),
-      'Siden har guides om priser, regler og forløb, når man skal have lavet ' +
+      'Siden har guides om materialer, regler og forløb, når man skal have lavet ' +
         'badeværelse, fliser eller tømrerarbejde i Danmark. Hver guide har kilder ' +
         'og findes også som Markdown.',
       [

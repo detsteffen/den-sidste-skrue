@@ -6,7 +6,7 @@ category: foer-du-gaar-i-gang
 photo: opmaerkning
 photoAlt: "Tømrer der måler op og markerer på et stykke træ."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Et accepteret tilbud binder begge parter; et overslag binder ikke på prisen."
   - "AB-Forbruger § 24, stk. 2: Håndværkeren skal spørge dig, før prisen overstiger overslaget med mere end 15 %."
@@ -38,8 +38,8 @@ sources:
 related:
   - hvad-skal-et-tilbud-indeholde
   - ab-forbruger
-  - toemrer-timepris
   - saadan-vaelger-du-en-toemrer
+  - haandvaerkerfradrag
 ---
 
 Håndværkere kalder mange ting et „tilbud”. Juridisk er der stor forskel på et tilbud og et overslag, og den forskel mærker du først for alvor, når regningen kommer. Har du styr på begreberne, før du siger ja, undgår du de fleste uenigheder om pris.
@@ -99,8 +99,6 @@ Sådan holder du styr på regningsarbejde:
 2. Spørg, hvad kørsel, materialeafhentning og bortskaffelse af affald koster.
 3. Bed om løbende status på brugte timer og det, der mangler.
 4. Overvej en loftpris: et maksimum, regningen ikke må overstige.
-
-Hvad en tømrer typisk tager i timen, kan du se i guiden om [tømrerens timepris](/blog/toemrer-timepris/).
 
 ## Hvad sker der med ekstraarbejde og uforudsete ting?
 

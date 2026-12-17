@@ -7,7 +7,7 @@ service: vinduer-og-doere
 photo: vinduer
 photoAlt: "Hvidt tofløjet vindue med sprosser set indefra, med efterårstræer udenfor."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Op til 9.000 kr. pr. person i 2026 og 9.200 kr. i 2027 – kun arbejdsløn, aldrig materialer."
   - "Skatteværdien er ca. 26 %: 9.000 kr. i fradrag giver omkring 2.300 kr. mindre i skat."
@@ -43,7 +43,7 @@ sources:
     url: "https://www.bolius.dk/haandvaerkerfradrag-og-servicefradrag-alt-du-skal-vide"
 related:
   - udskiftning-af-vinduer-og-doere
-  - hvad-koster-et-nyt-tag
+  - nyt-traegulv
   - hvad-skal-et-tilbud-indeholde
   - renovering-af-aeldre-hus
 ---
@@ -106,7 +106,7 @@ Et forsatsvindue er en ekstra ramme med glas, der sættes på et eksisterende vi
 
 Listen bruger ordet "f.eks." flere steder, så den er ikke helt udtømmende. Er du i tvivl om en konkret opgave – fx et ovenlysvindue, som listen ikke nævner særskilt – så spørg Skattestyrelsen på 72 22 28 28, før du regner med pengene.
 
-Ved en tagrenovering kan isoleringsdelen give fradrag, selv om resten af taget ikke gør. Bed tømreren om at opgøre lønnen til isoleringen for sig på fakturaen. Skattestyrelsen kræver nemlig, at det tydeligt fremgår, hvor stor en del af regningen der er arbejdsløn til den fradragsberettigede opgave. Læs mere om [prisen på et nyt tag](/blog/hvad-koster-et-nyt-tag/) og om [nye vinduer og døre](/blog/udskiftning-af-vinduer-og-doere/).
+Ved en tagrenovering kan isoleringsdelen give fradrag, selv om resten af taget ikke gør. Bed tømreren om at opgøre lønnen til isoleringen for sig på fakturaen. Skattestyrelsen kræver nemlig, at det tydeligt fremgår, hvor stor en del af regningen der er arbejdsløn til den fradragsberettigede opgave. Læs mere om [tag og tagrenovering](/vi-udfoerer/tag-og-tagrenovering/) og om [nye vinduer og døre](/blog/udskiftning-af-vinduer-og-doere/).
 
 ## Giver et nyt badeværelse håndværkerfradrag?
 
@@ -114,7 +114,7 @@ Nej. En badeværelsesrenovering står ikke på listen over grøn istandsættelse
 
 Enkelte dele af et badeværelsesprojekt kan dog stå på listen. Det gælder fx vandbåren gulvvarme, hvor installation af gulvvarmeslanger og rørføring er nævnt under anlæg til vandbåren varme. Elektrisk gulvvarme er ikke nævnt.
 
-Indgår en opgave fra listen, skal arbejdslønnen til netop den del stå for sig på fakturaen. Resten af regningen giver stadig ikke fradrag. Se, hvad [et nyt badeværelse typisk koster](/blog/hvad-koster-et-nyt-badevaerelse/), og regn uden fradrag, medmindre en del af arbejdet tydeligt står på listen.
+Indgår en opgave fra listen, skal arbejdslønnen til netop den del stå for sig på fakturaen. Resten af regningen giver stadig ikke fradrag. Regn derfor et nyt badeværelse uden fradrag, medmindre en del af arbejdet tydeligt står på listen.
 
 ## Hvilke betingelser skal være opfyldt?
 

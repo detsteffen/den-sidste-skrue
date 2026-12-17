@@ -1,13 +1,13 @@
 ---
 title: "Fliser i køkkenet: på væggen over bordpladen og på gulvet"
-description: "Fliser i køkkenet: højden mellem bordplade og overskabe, fugen mod bordpladen, stikkontakter, gulvfliser og gulvvarme, alternativer, pris og tid."
-answer: "Fliserne over køkkenbordet dækker typisk hele afstanden på 50–60 cm mellem bordplade og overskabe og afsluttes mod bordpladen med en elastisk silikonefuge, ikke en cementfuge. Du må selv skifte en eksisterende stikkontakt, men en ny eller flyttet kontakt kræver en autoriseret elinstallatør. Bag et gaskomfur skal materialet være ubrændbart. Klinker på gulvet kræver et helt stift underlag og har gavn af gulvvarme. Arbejdslønnen for at klæbe og fuge er 350–600 kr. pr. m² inkl. moms (2026)."
+description: "Fliser i køkkenet: højden mellem bordplade og overskabe, fugen mod bordpladen, stikkontakter, gulvfliser og gulvvarme, alternativer og tidsforbrug."
+answer: "Fliserne over køkkenbordet dækker typisk hele afstanden på 50–60 cm mellem bordplade og overskabe og afsluttes mod bordpladen med en elastisk silikonefuge, ikke en cementfuge. Du må selv skifte en eksisterende stikkontakt, men en ny eller flyttet kontakt kræver en autoriseret elinstallatør. Bag et gaskomfur skal materialet være ubrændbart. Klinker på gulvet kræver et helt stift underlag og har gavn af gulvvarme."
 category: fliser
 service: fliser-i-koekkenet
 photo: koekken
 photoAlt: "Køkken med træfronter og en lys plade med marmormønster mellem bordplade og overskabe."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Afstanden mellem bordplade og overskabe er typisk 50–60 cm, og fliserne dækker som regel hele stykket."
   - "Samlingen mellem bordplade og væg lukkes med sanitetssilikone, som Bolius anbefaler at skifte ca. hvert 5. år."
@@ -36,10 +36,10 @@ sources:
     url: "https://www.bolius.dk/indendoers-belaegninger-af-tegl-og-klinker-12230"
   - title: "Bolius – Værd at vide om fliser"
     url: "https://www.bolius.dk/guide-til-fliser-i-boligen-45664"
-  - title: "Byggeli – Lægning af fliser: pris 2026 pr. m²"
+  - title: "Byggeli – Lægning af fliser"
     url: "https://byggeli.dk/laegning-fliser/"
 related:
-  - pris-paa-flisearbejde
+  - valg-af-fliser-til-badevaerelset
   - cementfuge-eller-epoxyfuge
   - nye-fliser-oven-paa-gamle
   - nyt-traegulv
@@ -47,7 +47,7 @@ related:
 
 Fliser er et af de mest brugte materialer i køkkenet, fordi de tåler vand, fedt og hård rengøring. Men en flisevæg over bordpladen og et flisegulv er to forskellige opgaver med hver sine faldgruber: fugen mod bordpladen, stikkontakterne og underlaget under gulvet.
 
-Her får du svar på de spørgsmål, der typisk dukker op, når køkkenet skal have fliser – og hvad det koster og tager af tid.
+Her får du svar på de spørgsmål, der typisk dukker op, når køkkenet skal have fliser – og hvor lang tid det tager.
 
 ## Hvor højt skal fliserne gå over køkkenbordet?
 
@@ -122,22 +122,13 @@ De mest brugte alternativer er glas, stål og store keramiske plader. De har det
 
 Glasplader skal måles helt præcist, før de bestilles, fordi udskæringer til kontakter ikke kan laves på stedet. Laminat- og kompaktlaminatplader i samme dekor som bordpladen er også et valg, men tjek hos producenten, om pladen må sidde bag kogepladen, især ved gas.
 
-## Hvad koster fliser i køkkenet, og hvor lang tid tager det?
+## Hvor lang tid tager det at få fliser i køkkenet?
 
-Arbejdslønnen for at klæbe og fuge fliser indendørs ligger på 350–600 kr. pr. m² inkl. moms ifølge [Byggeli](https://byggeli.dk/laegning-fliser/) (2026). Fliserne koster 150–800 kr. pr. m² oveni, og forarbejde som spartling og primer 100–400 kr. pr. m².
-
-| Opgave | Pris inkl. moms (2026) |
-|---|---|
-| Arbejdsløn, klæbning og fugning | 350–600 kr. pr. m² |
-| Fliser (materiale) | 150–800 kr. pr. m² |
-| Underlag: spartling og primer | 100–400 kr. pr. m² |
-| Køkkengulv, alt inklusive | 600–1.400 kr. pr. m² |
-
-En flisevæg over bordpladen er sjældent mere end et par m². Byggeli skriver, at små flader med mange udskæringer trækker m²-prisen op, så her er det ofte opstart, tilskæring og udskæringer, der bestemmer prisen mere end arealet. Flere tal og forklaringer står i guiden [hvad koster flisearbejde pr. m²?](/blog/pris-paa-flisearbejde/)
+En flisevæg over bordpladen er sjældent mere end et par m². Her er det ofte opstart, tilskæring og udskæringer til kontakter, der bestemmer tiden og prisen mere end arealet.
 
 Tidsforbruget afhænger mest af ventetiden:
 
-1. En fagmand klæber typisk 8–15 m² fliser om dagen (Byggeli), så en køkkenvæg kan sættes op på en dag.
+1. En fagmand klæber typisk 8–15 m² fliser om dagen ([Byggeli](https://byggeli.dk/laegning-fliser/)), så en køkkenvæg kan sættes op på en dag.
 2. Fugningen tager en dag mere.
 3. Silikonefugen mod bordpladen skal stå mindst et døgn, før den får vand (Bolius).
 4. Et flisegulv skal hærde 1–3 dage efter fugning, før det tages i brug (Byggeli).

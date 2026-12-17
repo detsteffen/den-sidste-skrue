@@ -7,7 +7,7 @@ service: renovering-og-ombygning
 photo: gavl
 photoAlt: "Husgavl med lodret træbeklædning, et lille vindue og tegltag."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Sekundær bebyggelse på højst 50 m² i alt pr. grund kræver ikke byggetilladelse (BR18 § 5)."
   - "Inden for 2,5 m af skel: højst 2,5 m høj, højst 12 m langs skel og ingen vinduer eller døre mod naboen."
@@ -42,10 +42,10 @@ sources:
   - title: "Bolius – 5 regler du skal huske, når du bygger småprojekter i haven"
     url: "https://www.bolius.dk/5-regler-du-skal-huske-naar-du-bygger-smaaprojekter-i-haven-2558/"
 related:
-  - hvad-koster-en-traeterrasse
+  - hvilket-trae-til-terrasse
   - renovering-af-aeldre-hus
   - udskiftning-af-vinduer-og-doere
-  - hvilket-trae-til-terrasse
+  - saadan-vaelger-du-en-toemrer
 ---
 
 Mange små byggerier på en almindelig villagrund kan laves uden at spørge kommunen. Men grænserne er skarpe: Et par kvadratmeter for meget, en carport under husets tag eller en terrasse for tæt på naboen, og så skal du søge først.
@@ -118,7 +118,7 @@ Vil du have en hævet terrasse tættere på skel, overholder den ikke byggerette
 
 Sætter du tag over terrassen, bliver den en overdækket terrasse og tæller med i de 50 m². Er gulvet højst 0,3 m over terræn, gælder de samme skelregler som for skure. Er gulvet højere, skal overdækningen holde 2,5 m til skel. Lukker du den senere til en udestue, er det en ændret anvendelse, som kræver byggetilladelse.
 
-Læs mere om [prisen på en træterrasse](/blog/hvad-koster-en-traeterrasse/) og om [hvilket træ der holder bedst](/blog/hvilket-trae-til-terrasse/).
+Læs mere om [træterrasser](/vi-udfoerer/traeterrasser/) og om [hvilket træ der holder bedst](/blog/hvilket-trae-til-terrasse/).
 
 ## Skal man have byggetilladelse til en tilbygning, kvist eller ombygning?
 

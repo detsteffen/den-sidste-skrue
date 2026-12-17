@@ -10,7 +10,7 @@ const PAGES: Record<string, string> = {
   '': '2026-12-16',
   'vi-udfoerer/': '2026-12-15',
   'om-os/': '2026-12-15',
-  'blog/ordbog/': '2026-11-28',
+  'blog/ordbog/': '2026-12-17',
   'privatliv/': '2026-11-29',
 };
 

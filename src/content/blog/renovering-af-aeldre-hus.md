@@ -7,7 +7,7 @@ service: renovering-og-ombygning
 photo: gavl
 photoAlt: "Husgavl med lodret træbeklædning, et lille vindue og tegltag."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Huse opført før 1990 kan indeholde asbest – få lavet en forundersøgelse før renoveringen."
   - "PCB blev brugt i byggematerialer fra 1950 til 1977, fx i fugemasse og termoruder."
@@ -41,7 +41,7 @@ sources:
     url: "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/4_6/"
 related:
   - kraever-det-byggetilladelse
-  - hvad-koster-et-nyt-tag
+  - nyt-traegulv
   - udskiftning-af-vinduer-og-doere
   - hvad-skal-et-tilbud-indeholde
 ---
@@ -123,11 +123,11 @@ Bolius minder også om at tjekke, hvilket el-, VVS- og kloakarbejde der kræver 
 I et ældre, dårligt isoleret hus giver loftisolering, vinduer og varmeanlægget ofte mest for pengene. Bolius skriver, at energiforbedringer altid er en god idé i huse fra før 1980, der ikke allerede er godt isoleret. Den rigtige rækkefølge afhænger af det konkrete hus.
 
 - **Loftet:** I huse fra før 1979 finder man ofte kun 100–175 mm isolering. Tjek dampspærren først. Dampspærren er en tæt folie på den varme side af isoleringen, der forhindrer fugt i at trænge op i konstruktionen.
-- **Vinduerne:** Er træet sundt, kan det som regel bedst betale sig at skifte ruderne. Mange trævinduer fra 1960–1995 er dog lavet af splintved – træ fra de yderste lag af stammen – og så kan hele vinduet trænge til at blive skiftet. Se priser og krav i [guiden om nye vinduer og døre](/blog/udskiftning-af-vinduer-og-doere/).
+- **Vinduerne:** Er træet sundt, kan det som regel bedst betale sig at skifte ruderne. Mange trævinduer fra 1960–1995 er dog lavet af splintved – træ fra de yderste lag af stammen – og så kan hele vinduet trænge til at blive skiftet. Se kravene i [guiden om nye vinduer og døre](/blog/udskiftning-af-vinduer-og-doere/).
 - **Varmen:** Det betaler sig bedst at skifte varmeanlæg, hvis du har elvarme, et olie- eller pillefyr eller et naturgasfyr. Fjernvarme er som regel den bedste løsning, hvor den findes.
 - **Tag og facade:** Efterisolér, når du alligevel arbejder på dem. Det er væsentligt billigere, mens konstruktionen er åben.
 
-Skifter du kun tagbelægningen, skal du efterisolere, i det omfang det er rentabelt og ikke giver fugtskader. Skifter du hele taget med spær og isolering, skal det nye tag opfylde bygningsreglementets krav til isolering. En forbedring regnes som rentabel, når levetid gange årlig besparelse divideret med investeringen er større end 1,33 ([Bolius](https://www.bolius.dk/planlaeg-din-energirenovering-16742)). Hvad et nyt tag koster, kan du se i [guiden om prisen på et nyt tag](/blog/hvad-koster-et-nyt-tag/).
+Skifter du kun tagbelægningen, skal du efterisolere, i det omfang det er rentabelt og ikke giver fugtskader. Skifter du hele taget med spær og isolering, skal det nye tag opfylde bygningsreglementets krav til isolering. En forbedring regnes som rentabel, når levetid gange årlig besparelse divideret med investeringen er større end 1,33 ([Bolius](https://www.bolius.dk/planlaeg-din-energirenovering-16742)). Læs mere om [tag og tagrenovering](/vi-udfoerer/tag-og-tagrenovering/).
 
 ## Hvor stort et budget og en buffer skal du regne med?
 
@@ -142,4 +142,4 @@ Sådan lægger du budgettet:
 5. Kontakt forsikringsselskabet, før arbejdet går i gang.
 6. Skriv kontrakterne under, før renoveringen starter.
 
-Bolius understreger, at kontrakterne skal være på plads, inden arbejdet går i gang. Se, hvad et tilbud bør indeholde, i [guiden om et godt tilbud](/blog/hvad-skal-et-tilbud-indeholde/), og få et overblik over typiske priser i [prisoversigten](/blog/priser/).
+Bolius understreger, at kontrakterne skal være på plads, inden arbejdet går i gang. Se, hvad et tilbud bør indeholde, i [guiden om et godt tilbud](/blog/hvad-skal-et-tilbud-indeholde/).

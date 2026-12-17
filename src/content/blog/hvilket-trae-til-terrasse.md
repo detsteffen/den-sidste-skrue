@@ -1,13 +1,13 @@
 ---
-title: "Hvilket træ skal du vælge til terrassen? Holdbarhed, pris og pleje"
-description: "Trykimprægneret, lærk, thermowood, hårdttræ eller komposit? Se holdbarhed, pris og pleje for hver træsort, og hvordan du bygger terrassen, så den holder."
+title: "Hvilket træ skal du vælge til terrassen? Holdbarhed og pleje"
+description: "Trykimprægneret, lærk, thermowood, hårdttræ eller komposit? Se holdbarhed og pleje for hver træsort, og hvordan du bygger terrassen, så den holder."
 answer: "Trykimprægneret fyr er billigst; vælg NTR-klasse AB til brædder over jorden og NTR A til dele med jordkontakt. Lærk og douglas er også billige, men holder kortere. Thermowood og acetyleret træ er modificeret uden giftige kemikalier og holder længere end ubehandlet fyr. Hårdttræ som ipé og cumaru holder 25–40 år, men koster mest – vælg FSC- eller PEFC-mærket. Komposit holder 25–30 år. Alle typer kræver luft under brædderne, afstand til jorden og rustfri skruer."
 category: toemrerarbejde
 service: traeterrasser
 photo: terrasse
 photoAlt: "Terrasse med lange smalle brædder langs et hus med store glaspartier og træbeklædning."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "NTR AB er til træ over jorden (brugsklasse 3.2), NTR A til træ med jordkontakt (brugsklasse 4)."
   - "Varmebehandlet træ (thermowood) opvarmes til ca. 220 °C, så det optager mindre fugt."
@@ -37,16 +37,16 @@ sources:
     url: "https://www.bolius.dk/alternativer-til-trykimpraegneret-trae-19228"
   - title: "10-4 – Den komplette guide til træterrassen (13. august 2026)"
     url: "https://www.10-4.dk/guide/byggematerialer/terrassebraedder/traeterrasse-guide"
-  - title: "Sikker Byggeri – Træterrasse pris pr. m² 2026"
+  - title: "Sikker Byggeri – Træterrasser"
     url: "https://www.sikkerbyggeri.dk/articles/terrasse-pris-pr-m2"
 related:
-  - hvad-koster-en-traeterrasse
+  - haandvaerkerfradrag
   - kraever-det-byggetilladelse
   - hvad-skal-et-tilbud-indeholde
   - saadan-vaelger-du-en-toemrer
 ---
 
-Træsorten afgør, hvor længe terrassen holder, hvor meget pleje den kræver, og hvad den koster. Men selv det bedste træ går hurtigt til, hvis det ligger fugtigt. En terrasse er en af de hårdeste måder at bruge træ på, fordi vandet bliver liggende på de vandrette brædder.
+Træsorten afgør, hvor længe terrassen holder, og hvor meget pleje den kræver. Men selv det bedste træ går hurtigt til, hvis det ligger fugtigt. En terrasse er en af de hårdeste måder at bruge træ på, fordi vandet bliver liggende på de vandrette brædder.
 
 Her får du forskellene mellem de almindelige typer og de byggeregler, der gør mest for holdbarheden.
 
@@ -54,16 +54,16 @@ Her får du forskellene mellem de almindelige typer og de byggeregler, der gør 
 
 De almindelige valg er trykimprægneret fyr, nordiske træsorter som lærk, douglas og eg, modificeret træ som thermowood, hårdttræ som ipé og cumaru samt komposit, som ikke er rent træ. Trykimprægneret fyr er billigst, hårdttræ holder længst.
 
-| Træsort | Pris pr. m² inkl. montering | Levetid som terrasse | Pleje |
-|---|---|---|---|
-| Trykimprægneret fyr | 800–1.300 kr. | 10–15 år | Behandling mindst hvert 3. år |
-| Lærk | 1.100–1.700 kr. | 15–20 år | Olie eller maling; bliver hurtigt grå ubehandlet |
-| Eg og douglas | 1.200–1.800 kr. | 20–25 år | Behandling mindst hvert 3. år |
-| Thermowood | 1.300–2.000 kr. | 20–25 år | UV-beskyttende olie |
-| Komposit | 1.200–2.200 kr. | 25–30 år eller mere | Følg producentens anvisning |
-| Hårdttræ (fx ipé, cumaru) | 1.800–3.000 kr. og op | 25–40 år | Behandling mindst hvert 3. år, årligt for at bevare farven |
+| Træsort | Levetid som terrasse | Pleje |
+|---|---|---|
+| Trykimprægneret fyr | 10–15 år | Behandling mindst hvert 3. år |
+| Lærk | 15–20 år | Olie eller maling; bliver hurtigt grå ubehandlet |
+| Eg og douglas | 20–25 år | Behandling mindst hvert 3. år |
+| Thermowood | 20–25 år | UV-beskyttende olie |
+| Komposit | 25–30 år eller mere | Følg producentens anvisning |
+| Hårdttræ (fx ipé, cumaru) | 25–40 år | Behandling mindst hvert 3. år, årligt for at bevare farven |
 
-Priser og levetider er vejledende tal fra [Sikker Byggeri](https://www.sikkerbyggeri.dk/articles/terrasse-pris-pr-m2) (2026), som ikke oplyser, om priserne er inkl. moms. Plejen er fra Bolius, som anbefaler at behandle alle terrassebrædder mindst hvert tredje år og hvert år, hvis den oprindelige farve skal bevares. Levetiden afhænger meget af træets kvalitet, opbygningen og vedligeholdelsen. Hvad hele terrassen koster med underkonstruktion og ekstra, kan du se i [guiden om, hvad en træterrasse koster](/blog/hvad-koster-en-traeterrasse/).
+Levetiderne er vejledende tal fra [Sikker Byggeri](https://www.sikkerbyggeri.dk/articles/terrasse-pris-pr-m2) (2026). Plejen er fra Bolius, som anbefaler at behandle alle terrassebrædder mindst hvert tredje år og hvert år, hvis den oprindelige farve skal bevares. Levetiden afhænger meget af træets kvalitet, opbygningen og vedligeholdelsen.
 
 ## Hvad betyder NTR AB og NTR A på trykimprægneret træ?
 
@@ -89,7 +89,7 @@ Nordiske træsorter er billige og uden imprægnering, men holdbarheden afhænger
 - **Sibirisk lærk** skal have olie eller maling. Ubehandlet bliver den grå på få måneder og kan blive sortplettet.
 - **Europæisk lærk** er mindre holdbar på grund af bredere årringe og frarådes til terrasser.
 - **Douglasgran** holder ubehandlet ca. 25 år udendørs uden jordkontakt.
-- **Eg** holder ubehandlet normalt ca. 50 år uden jordkontakt og 15–20 år med jordkontakt. Den koster 3–4 gange så meget som gran.
+- **Eg** holder ubehandlet normalt ca. 50 år uden jordkontakt og 15–20 år med jordkontakt. Den er en del dyrere end gran.
 - **Robinie** holder lige så længe som eg.
 
 Tallene gælder træ uden jordkontakt, hvor andet ikke står. På en terrasse, hvor vandet ligger på brædderne, skal du regne med kortere tid.
@@ -105,7 +105,7 @@ Modificeret træ bliver sølvgråt med tiden, medmindre det olieres ca. én gang
 
 ## Hårdttræ: ipé, cumaru og bangkirai
 
-Hårdttræ holder længst af træsorterne, 25–40 år ifølge Sikker Byggeri, men koster også mest med 1.800–3.000 kr. pr. m² eller mere inkl. montering. Hårdttræ er tætte, tunge træsorter, oftest fra tropiske skove.
+Hårdttræ holder længst af træsorterne, 25–40 år ifølge Sikker Byggeri, men er også dyrest. Hårdttræ er tætte, tunge træsorter, oftest fra tropiske skove.
 
 Bolius beskriver forskellene sådan:
 
@@ -120,7 +120,7 @@ Under hårdttræ skal strøerne ligge med højst 50 cm afstand ifølge 10-4.
 
 ## Komposit: alternativet til træ
 
-Komposit koster 1.200–2.200 kr. pr. m² inkl. montering og holder 25–30 år eller mere ifølge Sikker Byggeri. Bolius regnede i 2024 med ca. 808 kr. pr. m² for kompositbrædder inkl. underkonstruktion, mod ca. 301 kr. for trykimprægneret træ.
+Komposit holder 25–30 år eller mere ifølge Sikker Byggeri, men er dyrere end trykimprægneret træ.
 
 Kompositbrædder er ikke rent træ, så de almindelige tommelfingerregler for træ passer ikke nødvendigvis. Følg producentens monteringsvejledning for strøafstand, mellemrum mellem brædderne og skruer.
 

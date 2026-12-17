@@ -1,24 +1,23 @@
 ---
-title: "Nye vinduer og døre: pris, regler og hvornår det kan betale sig"
-description: "Et nyt vindue koster typisk 3.800–19.000 kr. inkl. montering og moms. Se priser for træ, træ/alu og plast, BR18's energikrav og hvem der skal godkende."
-answer: "Et nyt vindue koster typisk 3.800–9.000 kr. i plast, 3.900–14.000 kr. i træ og 4.100–19.000 kr. i træ/alu inkl. montering og moms, afhængigt af størrelse og glas. Nye vinduer skal opfylde bygningsreglementet BR18 § 258: Et facadevindue skal have et energitilskud (Eref) på mindst 0 kWh/m² pr. år, et ovenlysvindue mindst 10 kWh/m² pr. år. Udskiftning kræver normalt ikke byggetilladelse, men lokalplanen kan stille krav til udseendet."
+title: "Nye vinduer og døre: materialer, regler og hvornår det kan betale sig"
+description: "Skal du have nye vinduer? Se forskellen på træ, træ/alu og plast, BR18's energikrav, hvornår det kan betale sig at skifte, og hvem der skal godkende."
+answer: "Træ er lettest at reparere, men skal males eller olieres. Træ/alu og plast skal kun vaskes og have smurt beslagene. Nye vinduer skal opfylde bygningsreglementet BR18 § 258: Et facadevindue skal have et energitilskud (Eref) på mindst 0 kWh/m² pr. år, et ovenlysvindue mindst 10 kWh/m² pr. år. Udskiftning kræver normalt ikke byggetilladelse, men lokalplanen kan stille krav til udseendet."
 category: toemrerarbejde
 service: vinduer-og-doere
 photo: vinduer
 photoAlt: "Hvidt sidehængt vindue med sprosser set indefra, med efterårstræer udenfor."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
-  - "Bolius' eksempel (2024): et sidehængt træ/alu-vindue på 600 × 1.200 mm koster ca. 6.900 kr. inkl. moms og arbejdsløn."
-  - "Montering anslås til 2.500–5.000 kr. pr. vindue og tager typisk 2–3 timer for en erfaren håndværker."
+  - "Montering af et almindeligt vindue tager typisk 2–3 timer for en erfaren håndværker."
   - "Facadevinduer skal have Eref på mindst 0 kWh/m² pr. år og ovenlysvinduer mindst 10 kWh/m² pr. år (BR18 § 258)."
   - "Ved udskiftning gælder energikravene, uanset om investeringen er rentabel (BR18 § 277)."
   - "Fugemasse i vinduer fra ca. 1955–1977 kan indeholde PCB."
 faq:
   - q: "Kan jeg nøjes med at skifte ruderne?"
-    a: "Ja, hvis rammer og karme er sunde. Bolius anslår ca. 1.800 kr. inkl. moms og arbejdsløn for at skifte en termorude på 400 × 1.000 mm til en energirude (2024-pris)."
+    a: "Ja, hvis rammer og karme er sunde. Så kan den gamle termorude skiftes til en energirude, som isolerer væsentligt bedre."
   - q: "Hvad er forsatsvinduer?"
-    a: "Et forsatsvindue er en ekstra ramme med glas, der monteres på det eksisterende vindue. Bolius anslår ca. 5.000 kr. pr. vindue for nye forsatsrammer i træ med energiglas (2024-pris). Nye forsatsvinduer skal have en U-værdi på højst 1,40 W/m²K (BR18 § 279)."
+    a: "Et forsatsvindue er en ekstra ramme med glas, der monteres på det eksisterende vindue. Nye forsatsvinduer skal have en U-værdi på højst 1,40 W/m²K (BR18 § 279)."
   - q: "Hvor længe holder et nyt vindue?"
     a: "Træ/alu-vinduer holder mindst 40 år ifølge Bolius. Trævinduer holder 30–100 år afhængigt af træets kvalitet og vedligeholdelsen, og plastvinduer holder mindst lige så længe som træ."
   - q: "Hvor tit skal trævinduer males?"
@@ -34,35 +33,24 @@ sources:
     url: "https://www.bolius.dk/saadan-skifter-du-til-energirigtige-vinduer-16433"
   - title: "Bolius – Nye vinduer: Skal du vælge plast, træ eller træ-alu?"
     url: "https://www.bolius.dk/nye-vinduer-plast-trae-eller-trae-alu-95844"
-  - title: "Klar – Hvad koster nye vinduer i 2026? (priser opdateret 7. september 2026)"
+  - title: "Klar – Guide til nye vinduer"
     url: "https://klarvinduer.dk/blog/hvad-koster-nye-vinduer"
   - title: "Københavns Kommune – Tjek om dit byggeri kræver byggetilladelse"
     url: "https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/tjek-om-dit-byggeri-kraever-byggetilladelse"
 related:
-  - hvad-koster-et-nyt-tag
+  - kraever-det-byggetilladelse
   - renovering-af-aeldre-hus
   - tilbud-eller-overslag
   - haandvaerkerfradrag
 ---
 
-Nye vinduer giver et lunere hus og en lavere varmeregning, men de er en stor investering, og det er ikke altid nødvendigt at skifte hele vinduet. Her får du priserne pr. vindue, de energikrav nye vinduer skal opfylde, og svar på, hvornår kommunen eller foreningen skal spørges først.
+Nye vinduer giver et lunere hus og en lavere varmeregning, men de er en stor investering, og det er ikke altid nødvendigt at skifte hele vinduet. Her får du forskellen på materialerne, de energikrav nye vinduer skal opfylde, og svar på, hvornår kommunen eller foreningen skal spørges først.
 
-Priserne er markedsestimater og inkl. moms. De afhænger meget af størrelse, glas og hvor meget der skal laves ved lysninger og fuger, så få altid et konkret tilbud.
+## Hvad bestemmer prisen på et nyt vindue?
 
-## Hvad koster et nyt vindue?
+Størrelse, materiale, antal lag glas og særlige glas som lyd- eller sikkerhedsglas betyder mest. Plast er som regel billigst og træ/alu dyrere end fyr. Hvor meget der skal laves ved lysninger og fuger, tæller også med, så få altid et konkret tilbud.
 
-Et nyt vindue koster typisk 3.800–19.000 kr. inkl. montering og moms. Plast er billigst og træ/alu dyrest. Et almindeligt sidehængt træ/alu-vindue på 600 × 1.200 mm koster ca. 6.900 kr. ifølge Bolius.
-
-| Vinduestype | Pris pr. vindue inkl. anslået montering (Klar, 2026) | Bolius-eksempel inkl. moms og arbejdsløn (2024) |
-|---|---|---|
-| Plast (PVC) | 3.800–9.000 kr. | – |
-| Træ | 3.900–14.000 kr. | ca. 20 % billigere end træ/alu |
-| Træ/alu | 4.100–19.000 kr. | ca. 6.900 kr. (600 × 1.200 mm, sidehængt) |
-| Energivindue med koblede rammer | – | ca. 8.000–9.000 kr. |
-
-Klar er en vinduesforhandler. Priserne er for vinduer med 2-lags glas, opdateret 7. september 2026, og monteringen er et anslået beløb på 2.500–5.000 kr. pr. vindue. Bolius' priser er fra Molio Priskalk og gælder 2024. Koblede rammer betyder, at vinduet har to rammer, der er koblet sammen og åbnes som én.
-
-Det store spænd i prisen skyldes især størrelse, materiale, antal lag glas og særlige glas som lyd- eller sikkerhedsglas. Bed om, at vinduer og montering står hver for sig i tilbuddet, så du kan se, hvor forskellen ligger.
+Bed om, at vinduer og montering står hver for sig i tilbuddet, så du kan se, hvor forskellen ligger.
 
 ### Hvad skal være med i prisen?
 
@@ -114,18 +102,15 @@ Ovenlysvinduer skal opfylde et strengere energikrav end facadevinduer: et energi
 
 Ved udskiftning af et ovenlysvindue, fx et Velux-vindue, er der mere arbejde end ved et facadevindue, fordi taget skal tætnes rundt om det nye vindue. Samlingen mellem tag og vindue må efter § 279 højst have et linjetab på 0,10 W/mK. Prisen afhænger af størrelse, glas og betjening, og om inddækning og indvendig lysning skal skiftes. Bed om et tilbud, hvor vindue, inddækning og arbejdsløn står hver for sig.
 
-Skal taget alligevel skiftes, er det oplagt at skifte ovenlysvinduerne samtidig. Se priserne i [guiden om, hvad et nyt tag koster](/blog/hvad-koster-et-nyt-tag/).
+Skal taget alligevel skiftes, er det oplagt at skifte ovenlysvinduerne samtidig. Læs mere om [tag og tagrenovering](/vi-udfoerer/tag-og-tagrenovering/).
 
 ## Kan det betale sig at skifte vinduerne?
 
-Det kan især betale sig, hvis vinduerne er utætte, rådne eller har ældre termoruder. Er rammer og karme sunde, er det ofte billigere at skifte ruderne eller sætte forsatsrammer på. Sådan ser alternativerne ud med Bolius' priser fra 2024, inkl. moms og arbejdsløn:
+Det kan især betale sig, hvis vinduerne er utætte, rådne eller har ældre termoruder. Er rammer og karme sunde, er det ofte billigere at skifte ruderne eller sætte forsatsrammer på. Mulighederne er:
 
-| Løsning | Pris pr. vindue (Bolius, 2024) |
-|---|---|
-| Ny energirude i eksisterende ramme (400 × 1.000 mm) | ca. 1.800 kr. |
-| Nye forsatsrammer i træ med energiglas | ca. 5.000 kr. |
-| Nyt sidehængt træ/alu-vindue (600 × 1.200 mm) | ca. 6.900 kr. |
-| Nyt energivindue med koblede rammer | ca. 8.000–9.000 kr. |
+- **Ny energirude i den eksisterende ramme.** Det mindste indgreb, når træet er sundt.
+- **Forsatsrammer med energiglas.** De sættes på det eksisterende vindue, som bliver siddende.
+- **Nyt vindue.** Løsningen, når ramme eller karm er rådden eller utæt.
 
 En energirude er en moderne termorude, der isolerer væsentligt bedre end ældre termoruder. Bolius anbefaler også at kigge efter varm kant, en høj g-værdi og GS- og DVV-mærkning, når du vælger glas.
 

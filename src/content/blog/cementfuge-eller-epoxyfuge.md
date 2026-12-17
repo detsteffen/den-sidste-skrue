@@ -1,13 +1,13 @@
 ---
 title: "Cementfuge eller epoxyfuge: hvad skal du vælge?"
-description: "Cementfuge er billig og nem, epoxyfuge er tæt og tåler kemi. Sammenligning af egenskaber, fugebredde, pris, rengøring, imprægnering og silikonefuger."
-answer: "Cementfuge er standard i de fleste badeværelser: den er billig – fx ca. 85 kr. for 5 kg – nem at lægge og findes til fuger på 2–20 mm. Epoxyfuge er vandtæt, tåler syre, baser og fedt og er let at holde ren, men sværere at lægge. Ingen af dem erstatter membranen, som er den egentlige vandtætning. Silikonefugerne i hjørner og overgange bør tjekkes årligt og som tommelfingerregel skiftes cirka hvert 5. år."
+description: "Cementfuge er billig og nem, epoxyfuge er tæt og tåler kemi. Sammenligning af egenskaber, fugebredde, rengøring, imprægnering og silikonefuger."
+answer: "Cementfuge er standard i de fleste badeværelser: den er billig, nem at lægge og findes til fuger på 2–20 mm. Epoxyfuge er vandtæt, tåler syre, baser og fedt og er let at holde ren, men sværere at lægge. Ingen af dem erstatter membranen, som er den egentlige vandtætning. Silikonefugerne i hjørner og overgange bør tjekkes årligt og som tommelfingerregel skiftes cirka hvert 5. år."
 category: fliser
 service: fliser-paa-gulv-og-vaeg
 photo: fliser
 photoAlt: "Hvide, rektangulære vægfliser med smalle, mørke fuger."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Polymerforstærket cementfuge (klasse CG2WA) findes til fugebredder på 2–20 mm."
   - "Epoxyfuge (klasse RG) findes til fugebredder på 1–20 mm og er vandtæt og damptæt."
@@ -35,13 +35,11 @@ sources:
     url: "https://www.bolius.dk/fuger-i-badevaerelset-16665"
   - title: "Bolius: Elastiske tætningsfuger i bad og køkken"
     url: "https://www.bolius.dk/elastiske-taetningsfuger-i-bad-og-koekken-18772"
-  - title: "BAUHAUS: LIP multifuge grå 5 kg (pris)"
-    url: "https://www.bauhaus.dk/lip-multifuge-gra-5-kg"
   - title: "BAUHAUS: LIP fugeforsegler 0,5 L"
     url: "https://www.bauhaus.dk/lip-fugeforsegler-0-5-l"
 related:
   - valg-af-fliser-til-badevaerelset
-  - pris-paa-flisearbejde
+  - nye-fliser-oven-paa-gamle
   - regler-for-vaadrum
   - fliser-i-koekkenet
 ---
@@ -66,7 +64,6 @@ En moderne polymerforstærket cementfuge som LIP Multifuge er vand- og smudsafvi
 | Temperatur | +5 til +25 °C | Mindst +10 °C på underlaget |
 | Gangbar | Efter 8 timer | Efter ca. 16 timer |
 | Tåler vand | Efter 24–48 timer | Efter ca. 3 døgn (kemikalier efter 7) |
-| Materialepris | ca. 85 kr. for 5 kg inkl. moms | Højere – bed om pris |
 
 Tallene stammer fra producenternes datablade: [LIP Multifuge](https://webassets.silvan.dk/resources/Assets/5106413_Produktinformation.pdf) og [PCI Durapox Premium](https://admin.murergrej.dk/media/wysiwyg/pdf/PCI_Durapox__Premium_Teknisk_datablad_DK_DA_1_.pdf). Andre produkter har andre tider, så følg altid databladet for netop den fuge, der bruges.
 
@@ -74,7 +71,7 @@ Uanset fugetype er det ikke fugen, der holder vandet ude af konstruktionen. Det 
 
 ## Hvornår er cementfuge det rigtige valg?
 
-Cementfuge er det rigtige valg i langt de fleste private badeværelser, køkkener og entréer. Den er billig, nem at lægge og vaske af, og den findes i mange farver. En pose på 5 kg koster ca. 85 kr. inkl. moms i byggemarkedet.
+Cementfuge er det rigtige valg i langt de fleste private badeværelser, køkkener og entréer. Den er billig, nem at lægge og vaske af, og den findes i mange farver.
 
 Vælg en polymerforstærket cementfuge til hårdtbrændte, ikke-sugende fliser som porcelæn. På lette konstruktioner af træ eller gips, som ikke er helt stabile, anbefaler LIP at tilsætte et elastisk tilsætningsmiddel for at gøre fugen mere fleksibel. Det samme gælder, når fliserne ligger direkte på gulvvarmeplader.
 
@@ -101,7 +98,7 @@ Smalle fuger kræver fliser med meget præcise mål og et plant underlag. Spørg
 
 ## Skal fugerne imprægneres, og hvordan holdes de rene?
 
-Det er ikke et krav at imprægnere fugerne. En polymerforstærket cementfuge er vand- og smudsafvisende fra fabrikken, og epoxy er tæt i sig selv. Vil du gøre cementfugerne lettere at holde fri for kalk og snavs, findes der fugeforseglere. En flaske på 0,5 liter koster ca. 189 kr. inkl. moms og rækker til omkring 50 m² ifølge forhandlerens angivelse af 0,1 liter pr. 10 m². Imprægnering gør ikke fugen vandtæt.
+Det er ikke et krav at imprægnere fugerne. En polymerforstærket cementfuge er vand- og smudsafvisende fra fabrikken, og epoxy er tæt i sig selv. Vil du gøre cementfugerne lettere at holde fri for kalk og snavs, findes der fugeforseglere. En flaske på 0,5 liter rækker til omkring 50 m² ifølge forhandlerens angivelse af 0,1 liter pr. 10 m². Imprægnering gør ikke fugen vandtæt.
 
 Til den daglige rengøring er almindeligt rengøringsmiddel nok. Pas på med syre: Ifølge [Bolius](https://www.bolius.dk/fuger-i-badevaerelset-16665) nedbryder eddike gradvist kalken i cementfugen, så den skal skiftes tidligere. Bruger du et afkalkningsmiddel, så følg anvisningen nøje. Mod skimmel anbefaler Bolius et middel beregnet til skimmel frem for klor. Den bedste forebyggelse er varme, udluftning og at trække vandet til afløbet efter badet.
 

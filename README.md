@@ -83,8 +83,10 @@ in a folder under `leads/`.
   the page for its own kind of job. Do not add near-identical pages per
   district. Texts are written the way Kasper talks to a customer, and only
   promise what the firm can stand behind.
-- **No prices:** the front page and the service pages show no hourly rates or
-  prices for work, and do not link to the price guides (Kasper, 2026-12-16).
+- **No prices:** no page shows hourly rates or prices for work or materials
+  (Kasper, 2026-12-16). Amounts in rules (AB-Forbruger, tax deduction,
+  complaint and municipal fees) and worked examples are fine. The six price
+  guides are gone; `_MOVED` in `server.py` sends their addresses on.
 - **Fixed texts:** the slogan, the paragraph "Vi mener, at godt håndværk …"
   on the front page and the two first paragraphs on Om os are Kasper's own.
   Do not change a word or a comma in them.
@@ -127,11 +129,11 @@ What the build makes from them, besides the pages:
 Crawlers only read `robots.txt` and `llms.txt` at the root of a domain, so
 they start working once the site has its own domain.
 
-**When a post changes,** set `updated` to the day it changed. Prices and
-rules go out of date, so read the price posts through once a year. The
-posts are written in a neutral voice and say nothing about the firm's own
-prices or promises; Kasper should read them before launch, and his own
-experience and photos make them stronger.
+**When a post changes,** set `updated` to the day it changed. Rules go
+out of date, so read the posts through once a year. The posts are written
+in a neutral voice and say nothing about prices or the firm's own promises;
+Kasper should read them before launch, and his own experience and photos
+make them stronger.
 
 ## Motion
 

@@ -7,7 +7,7 @@ service: badevaerelsesrenovering
 photo: badevaerelse-2
 photoAlt: "Badeværelse med grå fliser, bruseniche med glasvæg, toilet og dobbelt håndvask."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Under 3,25 m² eller højst 1,3 m bredt: alle vægge er vådzone helt op til loftet."
   - "En indbygningscisterne kræver cirka 20 cm hulrum i væggen."
@@ -21,8 +21,8 @@ faq:
     a: "Træbeklædning er kun tilladt uden for vådzonen. Da alle vægge regnes som vådzone i et badeværelse under 3,25 m² eller højst 1,3 m bredt, er der i praksis ikke plads til træbeklædning på væggene der."
   - q: "Er en foldebar bruseniche lige så tæt som en fast glasvæg?"
     a: "Den holder vandet inde, når den er foldet ud, men i et lille rum kan brusepladsen ikke afskærmes helt. Derfor er alle vægge vådzone, og gulvet skal have fald mod afløbet, uanset hvilken løsning du vælger."
-  - q: "Hvad koster det at renovere et lille badeværelse?"
-    a: "Et lille badeværelse koster ofte mere pr. m² end et stort, fordi VVS, el og sanitet koster næsten det samme uanset størrelse. Guiden om, hvad et nyt badeværelse koster, har priser pr. m² og eksempler for 3–6 m²."
+  - q: "Er et lille badeværelse billigere at renovere?"
+    a: "Ikke så meget, som man skulle tro. Det koster ofte mere pr. m² end et stort, fordi VVS, el og sanitet koster næsten det samme uanset størrelse."
   - q: "Skal jeg have byggetilladelse for at lave et lille badeværelse om?"
     a: "I et hus kræver en renovering normalt ikke tilladelse, så længe du ikke udvider det opvarmede areal. I en ejerlejlighed eller andel kan større ændringer, fx flytning af vægge eller toilet, kræve tilladelse fra både forening og kommune."
 sources:
@@ -41,7 +41,7 @@ sources:
 related:
   - regler-for-vaadrum
   - valg-af-fliser-til-badevaerelset
-  - hvad-koster-et-nyt-badevaerelse
+  - badevaerelsesrenovering-trin-for-trin
   - hvem-goer-hvad-i-badevaerelset
 ---
 
@@ -127,4 +127,4 @@ Ja, hvis du vælger den rigtige type. Elgulvvarme egner sig ifølge Bolius typis
 
 Elgulvvarme er nem og forholdsvis billig at installere, og den reagerer hurtigt, fordi varmetrådene ligger i et tyndt lag. Til gengæld er den to til tre gange så dyr i drift som vandbåren gulvvarme. Bolius fraråder derfor elgulvvarme, hvor vandbåren gulvvarme er mulig. Elgulvvarme bruges ofte som komfortvarme i lette badeværelsesgulve, typisk på 1. sal. Ligger badeværelset på et træbjælkelag, så læs også guiden om [badeværelse på træbjælkelag](/blog/badevaerelse-paa-traebjaelkelag/). En reparation af gulvvarmen kræver, at gulvet brydes op, så kvaliteten skal være i orden fra start.
 
-Gulvvarme, glasvæg og indbygningscisterne trækker alle prisen op. Se, hvad et badeværelse koster, i guiden [hvad koster et nyt badeværelse](/blog/hvad-koster-et-nyt-badevaerelse/).
+Gulvvarme, glasvæg og indbygningscisterne trækker alle prisen op. Bed om at få dem som særskilte poster i tilbuddet.

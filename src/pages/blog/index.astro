@@ -12,7 +12,7 @@ const PREVIEW_TERMS = ['AB-Forbruger', 'Bjælkelag', 'Fald', 'Klimaskærm', 'Mem
 
 const posts = await allPosts();
 const [lead, ...others] = FEATURED.map((id) => find(posts, id));
-const description = `Priser, regler og gode råd om badeværelser, fliser og tømrerarbejde. Guides fra ${site.name}, ${site.trade.toLowerCase()} i ${site.city}.`;
+const description = `Regler, materialer og gode råd om badeværelser, fliser og tømrerarbejde. Guides fra ${site.name}, ${site.trade.toLowerCase()} i ${site.city}.`;
 
 const schema = {
   '@context': 'https://schema.org',
@@ -43,11 +43,10 @@ const schema = {
       <PageHead
         title="Råd og guides"
         name="Blog"
-        lead="Hvad det koster, hvilke regler der gælder, og hvordan arbejdet forløber, når du skal have lavet badeværelse, fliser eller tømrerarbejde."
+        lead="Hvilke materialer du kan vælge, hvilke regler der gælder, og hvordan arbejdet forløber, når du skal have lavet badeværelse, fliser eller tømrerarbejde."
       >
         <nav class="jump" aria-label="Emner">
           {CATEGORY_IDS.map((id) => <a href={url(`blog/emne/${id}/`)}>{CATEGORIES[id].name}</a>)}
-          <a href={url('blog/priser/')}>Priser</a>
           <a href={url('blog/ordbog/')}>Ordbog</a>
         </nav>
       </PageHead>

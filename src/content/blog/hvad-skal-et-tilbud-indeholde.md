@@ -6,7 +6,7 @@ category: foer-du-gaar-i-gang
 photo: renovering
 photoAlt: "Byggeri under opførelse med stablet konstruktionstræ og stillads."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Efter AB-Forbruger betaler du, når arbejdet er afleveret, medmindre løbende betaling er aftalt (§§ 25–26)."
   - "Regninger på 8.000 kr. inkl. moms eller mere skal betales digitalt, ellers kan du hæfte for sælgers skat og moms (Skattestyrelsen)."
@@ -137,7 +137,7 @@ Sæt tilbuddene op side om side:
 | AB-Forbruger aftalt | | | |
 | Tilbuddet gælder til | | | |
 
-Det billigste tilbud er ikke nødvendigvis det billigste projekt. Et lavt tilbud med mange forbehold eller uden poster som affald og stillads kan ende dyrere end et højere tilbud, der dækker det hele. Ligger ét tilbud markant under de andre, så spørg hvorfor. Typiske markedspriser kan du se i [prisoversigten](/blog/priser/), og hvordan du tjekker selve firmaet, står i [sådan vælger du en tømrer, du kan stole på](/blog/saadan-vaelger-du-en-toemrer/).
+Det billigste tilbud er ikke nødvendigvis det billigste projekt. Et lavt tilbud med mange forbehold eller uden poster som affald og stillads kan ende dyrere end et højere tilbud, der dækker det hele. Ligger ét tilbud markant under de andre, så spørg hvorfor. Hvordan du tjekker selve firmaet, står i [sådan vælger du en tømrer, du kan stole på](/blog/saadan-vaelger-du-en-toemrer/).
 
 ## Tjekliste: det skal tilbuddet indeholde
 

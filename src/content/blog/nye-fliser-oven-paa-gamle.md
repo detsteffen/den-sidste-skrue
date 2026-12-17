@@ -7,7 +7,7 @@ service: fliser-paa-gulv-og-vaeg
 photo: badevaerelse-2
 photoAlt: "Badeværelse med grå fliser, bruseniche med glasdør og hvidt møbel med to håndvaske."
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-17
 facts:
   - "Gamle fliser, der lyder hule, når man banker på dem, sidder ikke fast og skal fjernes."
   - "Gamle fliser er et tæt underlag og skal primes med en primer til ikke-sugende flader."
@@ -43,7 +43,7 @@ related:
   - regler-for-vaadrum
   - badevaerelsesrenovering-trin-for-trin
   - fliser-i-koekkenet
-  - hvad-koster-et-nyt-badevaerelse
+  - valg-af-fliser-til-badevaerelset
 ---
 
 Det er fristende at lade de gamle fliser blive og lægge nye ovenpå. Du slipper for støv og nedbrydning, og det går hurtigere. Nogle steder er det en fin løsning, andre steder er det en genvej, der kan blive dyr.
@@ -127,4 +127,4 @@ Fjerner du selv fliserne, så vær opmærksom på, at [Bolius](https://www.boliu
 
 Maling er den mindst omfattende løsning, men den holder ikke evigt. [Bolius' vejledning om maling af fliser](https://www.bolius.dk/saadan-maler-du-fliser-i-badevaerelset-97381) anbefaler grundig rengøring, hæftegrunder, vådrumsegnet maling og mindst et døgns hærdning, før malingen udsættes for fugt. I områder med hårdt vand slides malingen hurtigere.
 
-Vil du vide, hvad en hel renovering koster, så læs [Hvad koster det at renovere et badeværelse?](/blog/hvad-koster-et-nyt-badevaerelse/), og vælger du nye fliser, så se [Sådan vælger du fliser til badeværelset](/blog/valg-af-fliser-til-badevaerelset/).
+Vil du vide, hvordan en hel renovering forløber, så læs [Badeværelsesrenovering trin for trin](/blog/badevaerelsesrenovering-trin-for-trin/), og vælger du nye fliser, så se [Sådan vælger du fliser til badeværelset](/blog/valg-af-fliser-til-badevaerelset/).
